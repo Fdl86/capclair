@@ -1472,7 +1472,7 @@
         "zoneType": "ZRT",
         "beta": true,
         "supAip": "247/26",
-        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO & CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
+        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO et CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
         "validFrom": "2026-12-01T00:00:00Z",
         "validTo": "2027-05-31T23:59:59Z",
         "activationMode": "notam",
@@ -1488,7 +1488,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "cc4999c32b052eaf8781",
+        "sourceFingerprint": "8c48e03167b59fdee04a",
         "parserVersion": "capclair-supaip-parser-3.0.3",
         "frequency": "Cahors AFIS : 119,230 MHz | Clermont INFO : 133,725 MHz | ne permettent pas le contournement de la zone après contact avec CAHORS Info 119.230 MHz. | Fréquence : 119.230 MHz"
       },
@@ -1533,7 +1533,7 @@
         "zoneType": "ZRT",
         "beta": true,
         "supAip": "247/26",
-        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO & CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
+        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO et CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
         "validFrom": "2026-12-01T00:00:00Z",
         "validTo": "2027-05-31T23:59:59Z",
         "activationMode": "notam",
@@ -1549,7 +1549,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "cc4999c32b052eaf8781",
+        "sourceFingerprint": "8c48e03167b59fdee04a",
         "parserVersion": "capclair-supaip-parser-3.0.3",
         "frequency": "Cahors AFIS : 119,230 MHz | Clermont INFO : 133,725 MHz | ne permettent pas le contournement de la zone après contact avec CAHORS Info 119.230 MHz. | Fréquence : 119.230 MHz"
       },
@@ -1594,7 +1594,7 @@
         "zoneType": "ZRT",
         "beta": true,
         "supAip": "247/26",
-        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO & CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
+        "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO et CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
         "validFrom": "2026-12-01T00:00:00Z",
         "validTo": "2027-05-31T23:59:59Z",
         "activationMode": "notam",
@@ -1610,7 +1610,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "cc4999c32b052eaf8781",
+        "sourceFingerprint": "8c48e03167b59fdee04a",
         "parserVersion": "capclair-supaip-parser-3.0.3",
         "frequency": "Cahors AFIS : 119,230 MHz | Clermont INFO : 133,725 MHz | ne permettent pas le contournement de la zone après contact avec CAHORS Info 119.230 MHz. | Fréquence : 119.230 MHz"
       },
@@ -59038,8 +59038,8 @@
       }
     }
   ],
-  "generatedAt": "2026-12-01T02:31:04Z",
-  "datasetGeneratedAt": "2026-12-01T02:31:04Z",
-  "datasetRevision": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc",
-  "businessContentSha256": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc"
+  "generatedAt": "2026-12-02T02:58:32Z",
+  "datasetGeneratedAt": "2026-12-02T02:58:32Z",
+  "datasetRevision": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
+  "businessContentSha256": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36"
 }

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T02:31:04Z",
-  "datasetGeneratedAt": "2026-12-01T02:31:04Z",
-  "datasetRevision": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc",
-  "businessContentSha256": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc",
+  "generatedAt": "2026-12-02T02:58:32Z",
+  "datasetGeneratedAt": "2026-12-02T02:58:32Z",
+  "datasetRevision": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
+  "businessContentSha256": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
@@ -66,7 +66,7 @@
     },
     {
       "supAip": "247/26",
-      "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO & CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
+      "title": "Création de trois zones réglementées temporaires « ZRT CAHORS AD ALPHA, BRAVO et CHARLIE » et de points de compte-rendu sur l'aérodrome de Cahors Lalbenque LFCC",
       "spatial": true,
       "mappedGeometryCount": 3,
       "expectedNamedGeometryCount": 3,
@@ -80,7 +80,7 @@
       "safetyFallbackFeatureNames": [],
       "ignoredReferenceObjectCount": 0,
       "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15094307/",
-      "sourceFingerprint": "cc4999c32b052eaf8781",
+      "sourceFingerprint": "8c48e03167b59fdee04a",
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
@@ -1781,20 +1781,20 @@
   "publicationsWithGeometry": 77,
   "featuresWithVerticalLimits": 479,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "948aaafe4e2121a7323fb32a888115e4d9ffe2885a7e319ce9042b6550a9c3fe",
-  "geoJsonSize": 1754687,
+  "geoJsonSha256": "46547b4e2cb97ba7231951833354f54f9a9f31a5e71564ae622249fdc5e0b664",
+  "geoJsonSize": 1754690,
   "files": {
     "data.geojson": {
-      "sha256": "948aaafe4e2121a7323fb32a888115e4d9ffe2885a7e319ce9042b6550a9c3fe",
-      "size": 1754687
+      "sha256": "46547b4e2cb97ba7231951833354f54f9a9f31a5e71564ae622249fdc5e0b664",
+      "size": 1754690
     },
     "status.json": {
-      "sha256": "109e269d8e0b303062af07bc5e89a15cf918a3459b855565c1201b62973e243a",
+      "sha256": "b53bb9f093c6d5925db0f694bad96eed6c39bfdd586eec6303c2bff3085b2d34",
       "size": 3639
     },
     "unmapped.json": {
-      "sha256": "0f8c97d0826034536785ebc97a05670dc5494ca9ce4b17edaa46b5afc3a2e8c5",
-      "size": 82964
+      "sha256": "4fa1909d4854c7e32212804d93027a812d60127d67a2dc7ffadde03eba9bfd43",
+      "size": 83183
     }
   },
   "legacyInvalidGeometryExceptions": [

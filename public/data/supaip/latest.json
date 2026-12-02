@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "datasetRevision": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc",
-  "datasetGeneratedAt": "2026-12-01T02:31:04Z",
-  "lastSuccessfulCheckAt": "2026-12-01T02:31:04Z",
+  "datasetRevision": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
+  "datasetGeneratedAt": "2026-12-02T02:58:32Z",
+  "lastSuccessfulCheckAt": "2026-12-02T02:58:32Z",
   "staleAfterHours": 36,
-  "checkMode": "listing-reuse",
-  "manifestUrl": "/data/supaip/revisions/d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc/manifest.json",
-  "manifestSha256": "8cc5a1907892a294604db05ce61d8e0015a300bb509c2b6f8381ed9ce860d8c2",
-  "manifestSize": 74925,
-  "businessContentSha256": "d18b8ed158a3fb4b0772b89969d963d19362666a683061bff21cf9627748f5cc"
+  "checkMode": "full-rebuild",
+  "manifestUrl": "/data/supaip/revisions/2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36/manifest.json",
+  "manifestSha256": "73689486a0227bb42b4d7bd2d6fc998bf0caec55b4a8e22277b9a79d50651228",
+  "manifestSize": 74926,
+  "businessContentSha256": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36"
 }
