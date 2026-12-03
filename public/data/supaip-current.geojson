@@ -8,6 +8,839 @@
   "features": [
     {
       "type": "Feature",
+      "id": "252-26-zrt-zdt-lima-2",
+      "properties": {
+        "id": "252-26-zrt-zdt-lima-2",
+        "name": "ZRT/ZDT LIMA 2",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 195",
+        "upperLimit": "FL 285",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.7398056,
+              43.6568472
+            ],
+            [
+              4.11,
+              43.4577778
+            ],
+            [
+              4.175,
+              43.63
+            ],
+            [
+              4.8963889,
+              43.5058333
+            ],
+            [
+              5.01,
+              43.3325
+            ],
+            [
+              5.8666667,
+              43.175
+            ],
+            [
+              5.1666667,
+              42.7666667
+            ],
+            [
+              5.1666667,
+              42.6083333
+            ],
+            [
+              2.7537639,
+              42.8715139
+            ],
+            [
+              2.7398056,
+              43.6568472
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-yankee",
+      "properties": {
+        "id": "252-26-zrt-yankee",
+        "name": "ZRT YANKEE",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "SFC",
+        "upperLimit": "8000 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 14,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [
+          "Polygone invalide: Self-intersection[1.75772659513155 44.20807766128]",
+          "Polygone invalide: Self-intersection[1.66907463825142 44.2081962778676]"
+        ],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.2275,
+              44.2061111
+            ],
+            [
+              3.3916667,
+              43.8833333
+            ],
+            [
+              3.5566667,
+              43.9355556
+            ],
+            [
+              3.3827778,
+              44.2705556
+            ],
+            [
+              3.2275,
+              44.2061111
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-victor",
+      "properties": {
+        "id": "252-26-zrt-victor",
+        "name": "ZRT VICTOR",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "SFC",
+        "upperLimit": "6500 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 14,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.1627778,
+              44.5375
+            ],
+            [
+              0.1336111,
+              44.4613889
+            ],
+            [
+              0.5,
+              44.3986111
+            ],
+            [
+              1.0219444,
+              44.3016667
+            ],
+            [
+              1.2945222,
+              44.255325
+            ],
+            [
+              1.5666667,
+              44.2083333
+            ],
+            [
+              2.4166667,
+              44.1361111
+            ],
+            [
+              2.6055556,
+              44.0583333
+            ],
+            [
+              3.3213889,
+              43.8427778
+            ],
+            [
+              3.3916667,
+              43.8833333
+            ],
+            [
+              3.5566667,
+              43.9355556
+            ],
+            [
+              3.5791667,
+              43.8916667
+            ],
+            [
+              3.5938889,
+              43.7
+            ],
+            [
+              3.6011111,
+              43.6872222
+            ],
+            [
+              3.525,
+              43.6527778
+            ],
+            [
+              2.6833333,
+              43.9
+            ],
+            [
+              2.475,
+              43.9611111
+            ],
+            [
+              2.375,
+              44.0111111
+            ],
+            [
+              2.09655,
+              44.0386417
+            ],
+            [
+              1.8178444,
+              44.0654944
+            ],
+            [
+              1.5388889,
+              44.0916667
+            ],
+            [
+              1.2245861,
+              44.1448778
+            ],
+            [
+              0.9097222,
+              44.1972222
+            ],
+            [
+              0.7597222,
+              44.2302778
+            ],
+            [
+              0.5,
+              44.2747222
+            ],
+            [
+              0.3,
+              44.2938889
+            ],
+            [
+              0.0666667,
+              44.1141667
+            ],
+            [
+              -0.1,
+              44.1083333
+            ],
+            [
+              -0.1166667,
+              44.1666667
+            ],
+            [
+              0.1166667,
+              44.3333333
+            ],
+            [
+              -0.1627778,
+              44.5375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-novembre",
+      "properties": {
+        "id": "252-26-zrt-novembre",
+        "name": "ZRT NOVEMBRE",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 205",
+        "upperLimit": "FL 305",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 7,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [
+          "Polygone invalide: Ring Self-intersection[8.1166667 42.4166667]"
+        ],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.1166667,
+              42.4166667
+            ],
+            [
+              8.95,
+              42.3
+            ],
+            [
+              8.9122222,
+              41.9994444
+            ],
+            [
+              9.2244444,
+              41.5694444
+            ],
+            [
+              9.225,
+              41.5013889
+            ],
+            [
+              8.8894444,
+              41.7980556
+            ],
+            [
+              8.8333333,
+              41.85
+            ],
+            [
+              8.3333333,
+              41.85
+            ],
+            [
+              8.3333333,
+              42.1166667
+            ],
+            [
+              8.1166667,
+              42.4166667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-lima-1",
+      "properties": {
+        "id": "252-26-zrt-lima-1",
+        "name": "ZRT LIMA 1",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 195",
+        "upperLimit": "FL 285",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5166667,
+              43.9333333
+            ],
+            [
+              1.9608333,
+              43.7562222
+            ],
+            [
+              2.032,
+              42.9831111
+            ],
+            [
+              -0.2333333,
+              43.2777778
+            ],
+            [
+              0.3819444,
+              43.6875
+            ],
+            [
+              0.4230556,
+              43.7444444
+            ],
+            [
+              0.5166667,
+              43.9333333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-fox-south-sup",
+      "properties": {
+        "id": "252-26-zrt-fox-south-sup",
+        "name": "ZRT FOX SOUTH SUP",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 315",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 9,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.3333333,
+              46.0
+            ],
+            [
+              2.8411111,
+              46.0469444
+            ],
+            [
+              2.9588889,
+              46.0236111
+            ],
+            [
+              2.9941667,
+              45.7875
+            ],
+            [
+              3.0241667,
+              45.1597222
+            ],
+            [
+              3.0277778,
+              45.0183333
+            ],
+            [
+              2.2958333,
+              44.6619444
+            ],
+            [
+              1.9625,
+              44.7611111
+            ],
+            [
+              1.7394444,
+              44.8138889
+            ],
+            [
+              1.3333333,
+              46.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-fox-south-low",
+      "properties": {
+        "id": "252-26-zrt-fox-south-low",
+        "name": "ZRT FOX SOUTH LOW",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "SFC",
+        "upperLimit": "FL 195",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 12,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.0241667,
+              45.1441667
+            ],
+            [
+              2.9955556,
+              45.7863889
+            ],
+            [
+              2.9588889,
+              46.0236111
+            ],
+            [
+              2.8411111,
+              46.0469444
+            ],
+            [
+              1.25,
+              46.0
+            ],
+            [
+              1.2616667,
+              45.5652778
+            ],
+            [
+              1.5333333,
+              45.1666667
+            ],
+            [
+              1.7394444,
+              44.8138889
+            ],
+            [
+              1.9625,
+              44.7611111
+            ],
+            [
+              2.4166667,
+              44.7427778
+            ],
+            [
+              3.0241667,
+              45.1441667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-fox-south-inf",
+      "properties": {
+        "id": "252-26-zrt-fox-south-inf",
+        "name": "ZRT FOX SOUTH INF",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 195",
+        "upperLimit": "FL 315",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 9,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.25,
+              46.0
+            ],
+            [
+              2.8411111,
+              46.0469444
+            ],
+            [
+              2.9588889,
+              46.0236111
+            ],
+            [
+              2.9941667,
+              45.7875
+            ],
+            [
+              3.0241667,
+              45.1597222
+            ],
+            [
+              3.0277778,
+              45.0183333
+            ],
+            [
+              2.2958333,
+              44.6619444
+            ],
+            [
+              1.9625,
+              44.7611111
+            ],
+            [
+              1.7394444,
+              44.8138889
+            ],
+            [
+              1.5333333,
+              45.1666667
+            ],
+            [
+              1.2616667,
+              45.5652778
+            ],
+            [
+              1.25,
+              46.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-echo-low",
+      "properties": {
+        "id": "252-26-zrt-echo-low",
+        "name": "ZRT ECHO LOW",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "SFC",
+        "upperLimit": "FL 135",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 12,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "medium",
+        "geometryWarnings": [
+          "Exclusion interne non découpée: contour extérieur affiché par prudence."
+        ],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.3511111,
+              44.5402778
+            ],
+            [
+              3.3230556,
+              44.5769444
+            ],
+            [
+              4.1708333,
+              44.9041667
+            ],
+            [
+              2.9997222,
+              45.7161111
+            ],
+            [
+              3.0241667,
+              45.1441667
+            ],
+            [
+              2.4166667,
+              44.7427778
+            ],
+            [
+              1.9625,
+              44.7611111
+            ],
+            [
+              2.2958333,
+              44.6619444
+            ],
+            [
+              3.2861111,
+              44.1252778
+            ],
+            [
+              3.5697222,
+              44.2580556
+            ],
+            [
+              3.3511111,
+              44.5402778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "252-26-zrt-echo",
+      "properties": {
+        "id": "252-26-zrt-echo",
+        "name": "ZRT ECHO",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "252/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+        "validFrom": "2027-01-19T00:00:00Z",
+        "validTo": "2027-01-20T23:59:59Z",
+        "activationMode": "schedule",
+        "activationText": "ZRT LIMA 1 - Du 19 janvier 2027 à 2300 au 20 janvier 2027 à 0200 ZRT/ZDT LIMA 2 - Du 19 janvier 2027 à 2230 au 20 janvier 2026 à 0145",
+        "lowerLimit": "FL 195",
+        "upperLimit": "FL 235",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 10,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e4d721755c3d6d3a8b45",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARINA (CDC de Mont de Marsan) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz | MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.0277778,
+              45.0183333
+            ],
+            [
+              3.0230556,
+              45.1841667
+            ],
+            [
+              3.6411111,
+              44.7047222
+            ],
+            [
+              3.28,
+              44.5583333
+            ],
+            [
+              3.2861111,
+              44.1252778
+            ],
+            [
+              2.2958333,
+              44.6619444
+            ],
+            [
+              3.0277778,
+              45.0183333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "250-26-zrt-zdt-rade-de-caen",
       "properties": {
         "id": "250-26-zrt-zdt-rade-de-caen",
@@ -9850,488 +10683,6 @@
     },
     {
       "type": "Feature",
-      "id": "235-26-zrt-bolou",
-      "properties": {
-        "id": "235-26-zrt-bolou",
-        "name": "ZRT BOLOU",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "235/26",
-        "title": "Création de 2 Zones Réglementées Temporaires (ZRT) dans la région de Barèges (65).",
-        "validFrom": "2026-11-15T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "TOUTES LES ZONES - Du 15 novembre 2026 au 01 avril 2027 H24 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM avec préavis de 72 h - Hors vacances scolaires zone C : du samedi 19 décembre 2026 au dimanche 3 janvier 2027 inclus, et du samedi 6 février 2027 au dimanche 21 février 2027 inclus FR Page 1/2 © SIA --- PAGE 2 --- SUP AIP 235/26 Date de publication : 29 OCT 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 175",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15088572/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "dbffea0cdc47dfe88910",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "PYRENEES INFO : 126,525 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              0.0894444,
-              42.8908142
-            ],
-            [
-              0.091972,
-              42.8907536
-            ],
-            [
-              0.0944888,
-              42.8905719
-            ],
-            [
-              0.0969839,
-              42.8902699
-            ],
-            [
-              0.0994467,
-              42.889849
-            ],
-            [
-              0.1018666,
-              42.8893109
-            ],
-            [
-              0.1042332,
-              42.888658
-            ],
-            [
-              0.1065364,
-              42.887893
-            ],
-            [
-              0.1087664,
-              42.8870192
-            ],
-            [
-              0.1109135,
-              42.8860404
-            ],
-            [
-              0.1129685,
-              42.8849608
-            ],
-            [
-              0.1149228,
-              42.8837849
-            ],
-            [
-              0.1167678,
-              42.8825179
-            ],
-            [
-              0.1184957,
-              42.8811652
-            ],
-            [
-              0.1200991,
-              42.8797325
-            ],
-            [
-              0.1215711,
-              42.8782261
-            ],
-            [
-              0.1229054,
-              42.8766522
-            ],
-            [
-              0.1240963,
-              42.8750178
-            ],
-            [
-              0.1251388,
-              42.8733298
-            ],
-            [
-              0.1260283,
-              42.8715955
-            ],
-            [
-              0.1267611,
-              42.8698222
-            ],
-            [
-              0.1273341,
-              42.8680176
-            ],
-            [
-              0.1277448,
-              42.8661894
-            ],
-            [
-              0.1279914,
-              42.8643454
-            ],
-            [
-              0.1280729,
-              42.8624935
-            ],
-            [
-              0.1279891,
-              42.8606417
-            ],
-            [
-              0.1277402,
-              42.8587979
-            ],
-            [
-              0.1273273,
-              42.8569699
-            ],
-            [
-              0.1267523,
-              42.8551657
-            ],
-            [
-              0.1260175,
-              42.8533929
-            ],
-            [
-              0.1251263,
-              42.8516591
-            ],
-            [
-              0.1240823,
-              42.8499717
-            ],
-            [
-              0.12289,
-              42.848338
-            ],
-            [
-              0.1215547,
-              42.846765
-            ],
-            [
-              0.1200819,
-              42.8452593
-            ],
-            [
-              0.1184781,
-              42.8438275
-            ],
-            [
-              0.1167501,
-              42.8424756
-            ],
-            [
-              0.1149052,
-              42.8412094
-            ],
-            [
-              0.1129514,
-              42.8400344
-            ],
-            [
-              0.1108971,
-              42.8389556
-            ],
-            [
-              0.108751,
-              42.8379775
-            ],
-            [
-              0.1065224,
-              42.8371045
-            ],
-            [
-              0.1042207,
-              42.8363401
-            ],
-            [
-              0.1018558,
-              42.8356877
-            ],
-            [
-              0.0994378,
-              42.8351501
-            ],
-            [
-              0.0969771,
-              42.8347296
-            ],
-            [
-              0.0944842,
-              42.8344279
-            ],
-            [
-              0.0919697,
-              42.8342464
-            ],
-            [
-              0.0894444,
-              42.8341858
-            ],
-            [
-              0.0869192,
-              42.8342464
-            ],
-            [
-              0.0844047,
-              42.8344279
-            ],
-            [
-              0.0819118,
-              42.8347296
-            ],
-            [
-              0.0794511,
-              42.8351501
-            ],
-            [
-              0.0770331,
-              42.8356877
-            ],
-            [
-              0.0746682,
-              42.8363401
-            ],
-            [
-              0.0723665,
-              42.8371045
-            ],
-            [
-              0.0701379,
-              42.8379775
-            ],
-            [
-              0.0679918,
-              42.8389556
-            ],
-            [
-              0.0659375,
-              42.8400344
-            ],
-            [
-              0.0639837,
-              42.8412094
-            ],
-            [
-              0.0621388,
-              42.8424756
-            ],
-            [
-              0.0604108,
-              42.8438275
-            ],
-            [
-              0.0588069,
-              42.8452593
-            ],
-            [
-              0.0573342,
-              42.846765
-            ],
-            [
-              0.0559988,
-              42.848338
-            ],
-            [
-              0.0548066,
-              42.8499717
-            ],
-            [
-              0.0537626,
-              42.8516591
-            ],
-            [
-              0.0528713,
-              42.8533929
-            ],
-            [
-              0.0521366,
-              42.8551657
-            ],
-            [
-              0.0515616,
-              42.8569699
-            ],
-            [
-              0.0511487,
-              42.8587979
-            ],
-            [
-              0.0508998,
-              42.8606417
-            ],
-            [
-              0.0508159,
-              42.8624935
-            ],
-            [
-              0.0508975,
-              42.8643454
-            ],
-            [
-              0.0511441,
-              42.8661894
-            ],
-            [
-              0.0515548,
-              42.8680176
-            ],
-            [
-              0.0521277,
-              42.8698222
-            ],
-            [
-              0.0528606,
-              42.8715955
-            ],
-            [
-              0.0537501,
-              42.8733298
-            ],
-            [
-              0.0547926,
-              42.8750178
-            ],
-            [
-              0.0559835,
-              42.8766522
-            ],
-            [
-              0.0573178,
-              42.8782261
-            ],
-            [
-              0.0587898,
-              42.8797325
-            ],
-            [
-              0.0603932,
-              42.8811652
-            ],
-            [
-              0.0621211,
-              42.8825179
-            ],
-            [
-              0.0639661,
-              42.8837849
-            ],
-            [
-              0.0659203,
-              42.8849608
-            ],
-            [
-              0.0679754,
-              42.8860404
-            ],
-            [
-              0.0701225,
-              42.8870192
-            ],
-            [
-              0.0723525,
-              42.887893
-            ],
-            [
-              0.0746557,
-              42.888658
-            ],
-            [
-              0.0770223,
-              42.8893109
-            ],
-            [
-              0.0794422,
-              42.889849
-            ],
-            [
-              0.081905,
-              42.8902699
-            ],
-            [
-              0.0844001,
-              42.8905719
-            ],
-            [
-              0.0869169,
-              42.8907536
-            ],
-            [
-              0.0894444,
-              42.8908142
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "235-26-zrt-barrere",
-      "properties": {
-        "id": "235-26-zrt-barrere",
-        "name": "ZRT BARRERE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "235/26",
-        "title": "Création de 2 Zones Réglementées Temporaires (ZRT) dans la région de Barèges (65).",
-        "validFrom": "2026-11-15T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "TOUTES LES ZONES - Du 15 novembre 2026 au 01 avril 2027 H24 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM avec préavis de 72 h - Hors vacances scolaires zone C : du samedi 19 décembre 2026 au dimanche 3 janvier 2027 inclus, et du samedi 6 février 2027 au dimanche 21 février 2027 inclus FR Page 1/2 © SIA --- PAGE 2 --- SUP AIP 235/26 Date de publication : 29 OCT 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 160",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15088572/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "dbffea0cdc47dfe88910",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "PYRENEES INFO : 126,525 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              0.1727778,
-              42.8616667
-            ],
-            [
-              0.1869444,
-              42.885
-            ],
-            [
-              0.1319444,
-              42.8980556
-            ],
-            [
-              0.1194444,
-              42.8891667
-            ],
-            [
-              0.1727778,
-              42.8616667
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "234-24-zrt-204-t2-new",
       "properties": {
         "id": "234-24-zrt-204-t2-new",
@@ -13886,137 +14237,6 @@
     },
     {
       "type": "Feature",
-      "id": "216-25-zrt-metz-thionville",
-      "properties": {
-        "id": "216-25-zrt-metz-thionville",
-        "name": "ZRT METZ - THIONVILLE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "216/25",
-        "title": "Création d’une Zone Réglementée Temporaire (ZRT) « METZ - THIONVILLE » pour vols hors vue d’un aéronef télépiloté sans équipage à bord entre le Centre Hospitalier Universitaire de METZ et le Centre Hospitalier de THIONVILLE (57)",
-        "validFrom": "2026-01-01T00:00:00Z",
-        "validTo": "2026-12-31T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "ZRT activable H24",
-        "lowerLimit": "SFC",
-        "upperLimit": "330 ft ASFC",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15016258/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "previous-parser-regression-fallback",
-        "geometryConfidence": "medium",
-        "geometryWarnings": [
-          "Zone conservée depuis la dernière base valide après une régression partielle du parseur.",
-          "Géométrie conservée depuis la dernière base valide après une régression complète du parseur."
-        ],
-        "sourceFingerprint": "fe8f8d5c24232c2aec93",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "STRASBOURG INFO : 119.450 MHz | LORRAINE TWR : 122.075 MHz",
-        "regressionFallback": true,
-        "regressionFallbackKind": "complete",
-        "regressionBaselineParserVersion": "capclair-supaip-parser-3.0.3"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              6.1397222,
-              49.3736111
-            ],
-            [
-              6.1533333,
-              49.3911111
-            ],
-            [
-              6.1666667,
-              49.3963889
-            ],
-            [
-              6.1997222,
-              49.3838889
-            ],
-            [
-              6.2013889,
-              49.3805556
-            ],
-            [
-              6.2125,
-              49.3780556
-            ],
-            [
-              6.2636111,
-              49.3572222
-            ],
-            [
-              6.2680556,
-              49.3369444
-            ],
-            [
-              6.2313889,
-              49.3252778
-            ],
-            [
-              6.3,
-              49.1891667
-            ],
-            [
-              6.3213889,
-              49.1016667
-            ],
-            [
-              6.2522222,
-              49.07
-            ],
-            [
-              6.2336111,
-              49.0813889
-            ],
-            [
-              6.2966667,
-              49.1111111
-            ],
-            [
-              6.2833333,
-              49.1444444
-            ],
-            [
-              6.2822222,
-              49.1769444
-            ],
-            [
-              6.2044444,
-              49.3375
-            ],
-            [
-              6.2425,
-              49.3416667
-            ],
-            [
-              6.2483333,
-              49.3480556
-            ],
-            [
-              6.1666667,
-              49.3805556
-            ],
-            [
-              6.1575,
-              49.3683333
-            ],
-            [
-              6.1397222,
-              49.3736111
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "214-25-zrt-airght",
       "properties": {
         "id": "214-25-zrt-airght",
@@ -17133,128 +17353,6 @@
             [
               3.6327778,
               50.3141667
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "186-26-zrt-cahors-ad-bravo",
-      "properties": {
-        "id": "186-26-zrt-cahors-ad-bravo",
-        "name": "ZRT CAHORS AD BRAVO",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "186/26",
-        "title": "Création de deux zones réglementées temporaires « ZRT CAHORS AD ALPHA et BRAVO » sur l'aérodrome de Cahors Lalbenque",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-11-30T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Horaires été -01H00 TOUTES LES ZONES - Du 14 septembre 2026 au 12 mars 2027 de 0700 à 2300 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM avec préavis de 72 h FR Page 1/2 © SIA --- PAGE 2 --- SUP AIP 186/26 Date de publication : 27 AUG 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "800 ft ASFC",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077200/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "2154e2bb184a6b2fc176",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CAHORS AFIS : 119,230 MHz | ne permettent pas le contournement de la zone après contact avec CAHORS Info 119.230 MHz ou contact | Fréquence : 119.230 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              1.4783333,
-              44.37
-            ],
-            [
-              1.4908333,
-              44.3616667
-            ],
-            [
-              1.4963889,
-              44.3477778
-            ],
-            [
-              1.4883333,
-              44.3466667
-            ],
-            [
-              1.4613889,
-              44.3616667
-            ],
-            [
-              1.4783333,
-              44.37
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "186-26-zrt-cahors-ad-alpha",
-      "properties": {
-        "id": "186-26-zrt-cahors-ad-alpha",
-        "name": "ZRT CAHORS AD ALPHA",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "186/26",
-        "title": "Création de deux zones réglementées temporaires « ZRT CAHORS AD ALPHA et BRAVO » sur l'aérodrome de Cahors Lalbenque",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-11-30T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Horaires été -01H00 TOUTES LES ZONES - Du 14 septembre 2026 au 12 mars 2027 de 0700 à 2300 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM avec préavis de 72 h FR Page 1/2 © SIA --- PAGE 2 --- SUP AIP 186/26 Date de publication : 27 AUG 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "500 ft ASFC",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077200/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "2154e2bb184a6b2fc176",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CAHORS AFIS : 119,230 MHz | ne permettent pas le contournement de la zone après contact avec CAHORS Info 119.230 MHz ou contact | Fréquence : 119.230 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              1.4783333,
-              44.37
-            ],
-            [
-              1.4908333,
-              44.3616667
-            ],
-            [
-              1.4963889,
-              44.3477778
-            ],
-            [
-              1.4883333,
-              44.3466667
-            ],
-            [
-              1.4613889,
-              44.3616667
-            ],
-            [
-              1.4783333,
-              44.37
             ]
           ]
         ]
@@ -59038,8 +59136,8 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T02:58:32Z",
-  "datasetGeneratedAt": "2026-12-02T02:58:32Z",
-  "datasetRevision": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
-  "businessContentSha256": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36"
+  "generatedAt": "2026-12-03T07:45:37Z",
+  "datasetGeneratedAt": "2026-12-03T07:45:37Z",
+  "datasetRevision": "fe1cb6e15fe1bdff5793aad48efebabd5403663ae2c0ff4b862f73664ad239a7",
+  "businessContentSha256": "fe1cb6e15fe1bdff5793aad48efebabd5403663ae2c0ff4b862f73664ad239a7"
 }

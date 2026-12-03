@@ -1,12 +1,50 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T02:58:32Z",
-  "datasetGeneratedAt": "2026-12-02T02:58:32Z",
-  "datasetRevision": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
-  "businessContentSha256": "2b8865cc1e6924c39bf0c2e1cc3c3d7d52029fd7af9250cd2219b0a5cf785a36",
+  "generatedAt": "2026-12-03T07:45:37Z",
+  "datasetGeneratedAt": "2026-12-03T07:45:37Z",
+  "datasetRevision": "fe1cb6e15fe1bdff5793aad48efebabd5403663ae2c0ff4b862f73664ad239a7",
+  "businessContentSha256": "fe1cb6e15fe1bdff5793aad48efebabd5403663ae2c0ff4b862f73664ad239a7",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
+    {
+      "supAip": "252/26",
+      "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
+      "spatial": true,
+      "mappedGeometryCount": 10,
+      "expectedNamedGeometryCount": 13,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "partial",
+      "partial": true,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 1,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099791/",
+      "sourceFingerprint": "e4d721755c3d6d3a8b45",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "251/26",
+      "title": "Création d’une RMZ (radio mandatory zone) expérimentale sur l’aérodrome de Colmar- Houssen (LFGA)",
+      "spatial": true,
+      "mappedGeometryCount": 0,
+      "expectedNamedGeometryCount": 0,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "unmapped",
+      "partial": false,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 1,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099789/",
+      "sourceFingerprint": "63cbb17a135ad03fb911",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
     {
       "supAip": "250/26",
       "title": "Création de Zones Réglementées Temporaires (13 ZRT) et de Zones Dangereuses Temporaires (4 ZDT) au profit de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
@@ -244,25 +282,6 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
-      "supAip": "235/26",
-      "title": "Création de 2 Zones Réglementées Temporaires (ZRT) dans la région de Barèges (65).",
-      "spatial": true,
-      "mappedGeometryCount": 2,
-      "expectedNamedGeometryCount": 2,
-      "declaredZoneCount": 2,
-      "missingVerticalCount": 0,
-      "status": "complete",
-      "partial": false,
-      "conservative": false,
-      "fallback": false,
-      "safetyFallbackFeatureCount": 0,
-      "safetyFallbackFeatureNames": [],
-      "ignoredReferenceObjectCount": 0,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15088572/",
-      "sourceFingerprint": "dbffea0cdc47dfe88910",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
       "supAip": "234/24",
       "title": "Modification des zones LF-R204 : Création de deux zones réglementées temporaires",
       "spatial": true,
@@ -390,27 +409,6 @@
       "spatial": false,
       "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15082889/",
       "sourceFingerprint": "0766c82a5a74861fd55e",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
-      "supAip": "216/25",
-      "title": "Création d’une Zone Réglementée Temporaire (ZRT) « METZ - THIONVILLE » pour vols hors vue d’un aéronef télépiloté sans équipage à bord entre le Centre Hospitalier Universitaire de METZ et le Centre Hospitalier de THIONVILLE (57)",
-      "spatial": true,
-      "mappedGeometryCount": 1,
-      "expectedNamedGeometryCount": 1,
-      "declaredZoneCount": 1,
-      "missingVerticalCount": 0,
-      "status": "fallback",
-      "partial": false,
-      "conservative": false,
-      "fallback": true,
-      "safetyFallbackFeatureCount": 1,
-      "safetyFallbackFeatureNames": [
-        "ZRT METZ - THIONVILLE"
-      ],
-      "ignoredReferenceObjectCount": 1,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15016258/",
-      "sourceFingerprint": "fe8f8d5c24232c2aec93",
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
@@ -636,7 +634,7 @@
       "title": "Ce SUP AIP sera remplacé par un SUP AIP publié le 10 décembre 2026 AD LFPO - Restriction d’utilisation de l'AD Paris-Orly cause travaux sur piste 06/24",
       "spatial": false,
       "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077212/",
-      "sourceFingerprint": "d1d02ce7ae4543c27987",
+      "sourceFingerprint": "d2b7a912f5496f7bd864",
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
@@ -710,25 +708,6 @@
       "spatial": false,
       "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077202/",
       "sourceFingerprint": "b30391ce6e9ef4f00d12",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
-      "supAip": "186/26",
-      "title": "Création de deux zones réglementées temporaires « ZRT CAHORS AD ALPHA et BRAVO » sur l'aérodrome de Cahors Lalbenque",
-      "spatial": true,
-      "mappedGeometryCount": 2,
-      "expectedNamedGeometryCount": 2,
-      "declaredZoneCount": 2,
-      "missingVerticalCount": 0,
-      "status": "complete",
-      "partial": false,
-      "conservative": false,
-      "fallback": false,
-      "safetyFallbackFeatureCount": 0,
-      "safetyFallbackFeatureNames": [],
-      "ignoredReferenceObjectCount": 0,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077200/",
-      "sourceFingerprint": "2154e2bb184a6b2fc176",
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
@@ -1584,25 +1563,6 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
-      "supAip": "042/26",
-      "title": "Création de trois zones réglementées temporaires (ZRT) au profit d’activités de parachutage en haute altitude (HALO et HAHO), et modification de l’activité PARA 520",
-      "spatial": true,
-      "mappedGeometryCount": 0,
-      "expectedNamedGeometryCount": 3,
-      "declaredZoneCount": 3,
-      "missingVerticalCount": 0,
-      "status": "unmapped",
-      "partial": false,
-      "conservative": false,
-      "fallback": false,
-      "safetyFallbackFeatureCount": 0,
-      "safetyFallbackFeatureNames": [],
-      "ignoredReferenceObjectCount": 0,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15032762/",
-      "sourceFingerprint": "0d57d29fef43fd211402",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
       "supAip": "041/26",
       "title": "Création de deux zones réglementées temporaires « ZRT CINTEGABELLE ALPHA et BRAVO » en Haute-Garonne (31)",
       "spatial": true,
@@ -1776,25 +1736,25 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     }
   ],
-  "featureCount": 481,
-  "publicationCount": 105,
-  "publicationsWithGeometry": 77,
-  "featuresWithVerticalLimits": 479,
+  "featureCount": 486,
+  "publicationCount": 103,
+  "publicationsWithGeometry": 75,
+  "featuresWithVerticalLimits": 484,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "46547b4e2cb97ba7231951833354f54f9a9f31a5e71564ae622249fdc5e0b664",
-  "geoJsonSize": 1754690,
+  "geoJsonSha256": "6f6ee358343a02f9b3b56564d15aee016f84899cf18d789f559191adf1b8864f",
+  "geoJsonSize": 1761932,
   "files": {
     "data.geojson": {
-      "sha256": "46547b4e2cb97ba7231951833354f54f9a9f31a5e71564ae622249fdc5e0b664",
-      "size": 1754690
+      "sha256": "6f6ee358343a02f9b3b56564d15aee016f84899cf18d789f559191adf1b8864f",
+      "size": 1761932
     },
     "status.json": {
-      "sha256": "b53bb9f093c6d5925db0f694bad96eed6c39bfdd586eec6303c2bff3085b2d34",
-      "size": 3639
+      "sha256": "79d4b40ada93082bd3391c1011a83958600af8f99fc2c255b94409856e505089",
+      "size": 3511
     },
     "unmapped.json": {
-      "sha256": "4fa1909d4854c7e32212804d93027a812d60127d67a2dc7ffadde03eba9bfd43",
-      "size": 83183
+      "sha256": "33f715c05ff7461c09613108b84f47ea9c2c0706d01b87d9e3b793a21bc069a5",
+      "size": 64793
     }
   },
   "legacyInvalidGeometryExceptions": [
