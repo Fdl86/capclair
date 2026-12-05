@@ -2,15 +2,15 @@
   "schemaVersion": 2,
   "mode": "automatic",
   "beta": true,
-  "generatedAt": "2026-12-05T07:59:38Z",
-  "datasetGeneratedAt": "2026-12-05T07:59:38Z",
-  "lastSuccessfulCheckAt": "2026-12-05T07:59:38Z",
+  "generatedAt": "2026-12-05T20:40:22Z",
+  "datasetGeneratedAt": "2026-12-05T20:40:22Z",
+  "lastSuccessfulCheckAt": "2026-12-05T20:40:22Z",
   "checkMode": "listing-reuse",
   "sourceUpdatedAt": "2026-12-03T00:00:00Z",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
-  "datasetRevision": "394b9b2b4a69d010d0f9b574dde4e3a2a46bde1d2d4e2f600ed1c0d25d5f141b",
-  "businessContentSha256": "394b9b2b4a69d010d0f9b574dde4e3a2a46bde1d2d4e2f600ed1c0d25d5f141b",
+  "datasetRevision": "0ef40e5ca97da9d105b2ade1cdfed8f0477ed0c3314558844d4575f3cf0edc74",
+  "businessContentSha256": "0ef40e5ca97da9d105b2ade1cdfed8f0477ed0c3314558844d4575f3cf0edc74",
   "overrideRevision": "092a0d66c8ab300d198ad01eeb48da5d5bf812164cc9eca1e9236d0ece81b73f",
   "listingPublicationCount": 103,
   "processedPublicationCount": 103,
@@ -105,5 +105,5 @@
   },
   "staleAfterHours": 36,
   "message": "Parser V3.2: chaque publication est comparée à la dernière base valide. Toute chute non restaurée bloque le workflow avant écriture; les ZRT portant un code LF-R restent reconnues comme zones temporaires. Vérifier le PDF, SOFIA et les NOTAM avant le vol.",
-  "manifestUrl": "/data/supaip/revisions/394b9b2b4a69d010d0f9b574dde4e3a2a46bde1d2d4e2f600ed1c0d25d5f141b/manifest.json"
+  "manifestUrl": "/data/supaip/revisions/0ef40e5ca97da9d105b2ade1cdfed8f0477ed0c3314558844d4575f3cf0edc74/manifest.json"
 }
