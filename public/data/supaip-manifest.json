@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T02:15:52Z",
-  "datasetGeneratedAt": "2026-12-08T02:15:52Z",
-  "datasetRevision": "e33f72998777bbce466960e1785359adcff0dc0e534802023a144e4d2281efd9",
-  "businessContentSha256": "e33f72998777bbce466960e1785359adcff0dc0e534802023a144e4d2281efd9",
+  "generatedAt": "2026-12-08T18:44:26Z",
+  "datasetGeneratedAt": "2026-12-08T18:44:26Z",
+  "datasetRevision": "317dc64ac28d7acb9d281241e6dd465adcdd6edbf60ffc60d55394b60b8b4c2c",
+  "businessContentSha256": "317dc64ac28d7acb9d281241e6dd465adcdd6edbf60ffc60d55394b60b8b4c2c",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
@@ -1741,20 +1741,20 @@
   "publicationsWithGeometry": 75,
   "featuresWithVerticalLimits": 484,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "77197aa2be7d82ab2b36db86ddc82122117da3118c8c89fb48f4689aa2aa50ed",
+  "geoJsonSha256": "29461508462f6a8a42fa3596adf33f25783205d4b3015a65321fce7ec61db4a4",
   "geoJsonSize": 1761932,
   "files": {
     "data.geojson": {
-      "sha256": "77197aa2be7d82ab2b36db86ddc82122117da3118c8c89fb48f4689aa2aa50ed",
+      "sha256": "29461508462f6a8a42fa3596adf33f25783205d4b3015a65321fce7ec61db4a4",
       "size": 1761932
     },
     "status.json": {
-      "sha256": "078456ca50eed635e7631cbab9495b26a3e472f63707b29730911401bbe2b285",
+      "sha256": "c76203a9b071419e977d27f8684e63ec150602d454593f105b66ac992f4c6306",
       "size": 3511
     },
     "unmapped.json": {
-      "sha256": "2e0bff77c9a582015bba8c9fc80ad1399184caec9ebac8b97557648811bf5a6b",
-      "size": 65213
+      "sha256": "d2808a152fc49c79b425f0f41b805fb50dc72765272192be5c229b7921d83642",
+      "size": 65359
     }
   },
   "legacyInvalidGeometryExceptions": [
