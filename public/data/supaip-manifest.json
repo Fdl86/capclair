@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:18:23Z",
-  "datasetGeneratedAt": "2026-12-10T03:18:23Z",
-  "datasetRevision": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f",
-  "businessContentSha256": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f",
+  "generatedAt": "2026-12-10T23:03:26Z",
+  "datasetGeneratedAt": "2026-12-10T23:03:26Z",
+  "datasetRevision": "80cd62ea0b003c31e126b9ff1554a758ba32915927c179f15dd2dca827545444",
+  "businessContentSha256": "80cd62ea0b003c31e126b9ff1554a758ba32915927c179f15dd2dca827545444",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
@@ -69,8 +69,8 @@
       "expectedNamedGeometryCount": 16,
       "declaredZoneCount": null,
       "missingVerticalCount": 0,
-      "status": "partial",
-      "partial": true,
+      "status": "complete",
+      "partial": false,
       "conservative": false,
       "fallback": false,
       "safetyFallbackFeatureCount": 0,
@@ -1806,20 +1806,20 @@
   "publicationsWithGeometry": 78,
   "featuresWithVerticalLimits": 502,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "1ceb7d9290180365e685bd0a6f5e1c92a924cb7b4dd4d33ffb940ba90cd16553",
+  "geoJsonSha256": "f11a0d7e5eb6979547c1f66643d8c8d33b66edd4e089187baf520e1b8d8999fd",
   "geoJsonSize": 1815071,
   "files": {
     "data.geojson": {
-      "sha256": "1ceb7d9290180365e685bd0a6f5e1c92a924cb7b4dd4d33ffb940ba90cd16553",
+      "sha256": "f11a0d7e5eb6979547c1f66643d8c8d33b66edd4e089187baf520e1b8d8999fd",
       "size": 1815071
     },
     "status.json": {
-      "sha256": "a615595c41073b1cd1df1f204c86ca226d0ff5838aed27508980627b7173addd",
+      "sha256": "1a111eada7a35d2b877ff548f81bc152258ee24d54d0775626dc1a907eeac60b",
       "size": 3511
     },
     "unmapped.json": {
-      "sha256": "9821a1b299932acfd1ef97617778e2df0165880b23e10b0daab60e4791d04dfc",
-      "size": 67861
+      "sha256": "9081e3b81dd62d6c72b8274042cf19291830a57bc97f552955dbb4f6b1788c06",
+      "size": 65741
     }
   },
   "legacyInvalidGeometryExceptions": [
