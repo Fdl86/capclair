@@ -8,6 +8,2987 @@
   "features": [
     {
       "type": "Feature",
+      "id": "257-26-zrt-rouen-chu",
+      "properties": {
+        "id": "257-26-zrt-rouen-chu",
+        "name": "ZRT ROUEN CHU",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "257/26",
+        "title": "Transport expérimental par drones d’analyses biologiques entre l'hôpital Saint-Julien et le CHU Charles Nicolle de Rouen",
+        "validFrom": "2026-12-27T00:00:00Z",
+        "validTo": "2027-06-26T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ROUEN CHU - Du 27 décembre 2026 au 26 juin 2027 Activable de 2200 à 0200 - Activable entre 2200 et 0200 chaque nuit du dimanche soir au samedi matin (ETE H-1) FR Page 1/2 © SIA --- PAGE 2 --- SUP AIP 257/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "330 ft ASFC",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099801/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 2,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f4134ba38f81f8ebee5",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "ROUEN TWR : 120,200 MHz | LILLE INFO : 134,825 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.0561111,
+              49.4188889
+            ],
+            [
+              1.0747222,
+              49.4236111
+            ],
+            [
+              1.0866667,
+              49.4227778
+            ],
+            [
+              1.0947222,
+              49.4247222
+            ],
+            [
+              1.105,
+              49.4255556
+            ],
+            [
+              1.1144444,
+              49.4327778
+            ],
+            [
+              1.1138889,
+              49.4422222
+            ],
+            [
+              1.11,
+              49.4422222
+            ],
+            [
+              1.1102778,
+              49.4338889
+            ],
+            [
+              1.1030556,
+              49.4280556
+            ],
+            [
+              1.0938889,
+              49.4272222
+            ],
+            [
+              1.0863889,
+              49.4255556
+            ],
+            [
+              1.0738889,
+              49.4261111
+            ],
+            [
+              1.0544444,
+              49.4211111
+            ],
+            [
+              1.0561111,
+              49.4188889
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-zdt-novembre",
+      "properties": {
+        "id": "256-26-zrt-zdt-novembre",
+        "name": "ZRT/ZDT NOVEMBRE",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 205",
+        "upperLimit": "FL 305",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 5,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.1166667,
+              42.4166667
+            ],
+            [
+              8.95,
+              42.3
+            ],
+            [
+              8.9122222,
+              41.9994444
+            ],
+            [
+              9.2244444,
+              41.5694444
+            ],
+            [
+              9.225,
+              41.5013889
+            ],
+            [
+              8.8894444,
+              41.7980556
+            ],
+            [
+              8.8333333,
+              41.85
+            ],
+            [
+              8.3333333,
+              41.85
+            ],
+            [
+              8.3333333,
+              42.1166667
+            ],
+            [
+              8.1166667,
+              42.4166667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-zdt-antares-zoulou-4",
+      "properties": {
+        "id": "256-26-zrt-zdt-antares-zoulou-4",
+        "name": "ZRT/ZDT ANTARES ZOULOU 4",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 245",
+        "upperLimit": "FL 275",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.3424972,
+              43.7458
+            ],
+            [
+              7.17565,
+              43.6476306
+            ],
+            [
+              8.9650278,
+              42.4656972
+            ],
+            [
+              8.9872222,
+              42.6538889
+            ],
+            [
+              7.3424972,
+              43.7458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-zdt-antares-delta-2",
+      "properties": {
+        "id": "256-26-zrt-zdt-antares-delta-2",
+        "name": "ZRT/ZDT ANTARES DELTA 2",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 18,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "medium",
+        "geometryWarnings": [
+          "Exclusion interne non découpée: contour extérieur affiché par prudence."
+        ],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.2572222,
+              47.7266667
+            ],
+            [
+              -3.7444444,
+              47.5438889
+            ],
+            [
+              -3.0208333,
+              47.2491667
+            ],
+            [
+              -1.6136111,
+              46.3819444
+            ],
+            [
+              -1.625,
+              46.3333333
+            ],
+            [
+              -1.4833333,
+              46.1333333
+            ],
+            [
+              -1.2902778,
+              45.7977778
+            ],
+            [
+              -1.1722222,
+              45.5608333
+            ],
+            [
+              -1.9333333,
+              45.5611111
+            ],
+            [
+              -1.8911111,
+              45.6833333
+            ],
+            [
+              -2.1325,
+              45.7
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -3.1827778,
+              45.7444444
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -4.6841667,
+              46.8677778
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -4.2572222,
+              47.7266667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-zdt-antares-delta-1",
+      "properties": {
+        "id": "256-26-zrt-zdt-antares-delta-1",
+        "name": "ZRT/ZDT ANTARES DELTA 1",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 18,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.9333333,
+              45.5611111
+            ],
+            [
+              -1.4308333,
+              45.5611111
+            ],
+            [
+              -1.7308333,
+              43.7219444
+            ],
+            [
+              -1.7833333,
+              43.7111111
+            ],
+            [
+              -1.7833333,
+              43.5833333
+            ],
+            [
+              -2.5194444,
+              43.8388889
+            ],
+            [
+              -2.7288889,
+              43.9108333
+            ],
+            [
+              -2.9125,
+              43.9736111
+            ],
+            [
+              -3.8813889,
+              44.2947222
+            ],
+            [
+              -4.0002778,
+              44.3333333
+            ],
+            [
+              -4.3508333,
+              44.3983333
+            ],
+            [
+              -4.2563889,
+              45.3772222
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -3.8280556,
+              45.7694444
+            ],
+            [
+              -3.4438889,
+              45.7552778
+            ],
+            [
+              -3.1827778,
+              45.7444444
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -2.1325,
+              45.7
+            ],
+            [
+              -1.8911111,
+              45.6833333
+            ],
+            [
+              -1.9333333,
+              45.5611111
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-zoulou-3",
+      "properties": {
+        "id": "256-26-zrt-antares-zoulou-3",
+        "name": "ZRT ANTARES ZOULOU 3",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 245",
+        "upperLimit": "FL 275",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.483425,
+              45.4971694
+            ],
+            [
+              4.33415,
+              45.3781889
+            ],
+            [
+              7.17565,
+              43.6476306
+            ],
+            [
+              7.3424972,
+              43.7458
+            ],
+            [
+              4.483425,
+              45.4971694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-zoulou-2",
+      "properties": {
+        "id": "256-26-zrt-antares-zoulou-2",
+        "name": "ZRT ANTARES ZOULOU 2",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 245",
+        "upperLimit": "FL 275",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.3162056,
+              46.3589972
+            ],
+            [
+              2.6837083,
+              46.3042444
+            ],
+            [
+              4.33415,
+              45.3781889
+            ],
+            [
+              4.483425,
+              45.4971694
+            ],
+            [
+              2.7813889,
+              46.4561111
+            ],
+            [
+              2.6244861,
+              46.4801528
+            ],
+            [
+              2.3162056,
+              46.3589972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-zoulou-1",
+      "properties": {
+        "id": "256-26-zrt-antares-zoulou-1",
+        "name": "ZRT ANTARES ZOULOU 1",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 245",
+        "upperLimit": "FL 275",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.1913889,
+              46.6338889
+            ],
+            [
+              2.3162056,
+              46.3589972
+            ],
+            [
+              2.6244861,
+              46.4801528
+            ],
+            [
+              0.2340528,
+              46.7812722
+            ],
+            [
+              0.1913889,
+              46.6338889
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-charlie",
+      "properties": {
+        "id": "256-26-zrt-antares-charlie",
+        "name": "ZRT ANTARES CHARLIE",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "6000 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 15,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "medium",
+        "geometryWarnings": [
+          "Exclusion interne non découpée: contour extérieur affiché par prudence."
+        ],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.4516667,
+              43.7347222
+            ],
+            [
+              0.2241667,
+              43.7566667
+            ],
+            [
+              0.0661111,
+              44.1122222
+            ],
+            [
+              -0.6861111,
+              44.0825
+            ],
+            [
+              -0.9,
+              44.2
+            ],
+            [
+              -1.0963889,
+              44.1130556
+            ],
+            [
+              -1.3256889,
+              44.1041278
+            ],
+            [
+              -1.3669333,
+              43.9541
+            ],
+            [
+              -1.3977611,
+              43.8378639
+            ],
+            [
+              -1.375,
+              43.8583333
+            ],
+            [
+              -1.1922222,
+              44.0277778
+            ],
+            [
+              -1.0888889,
+              43.9694444
+            ],
+            [
+              -0.9194444,
+              43.9361111
+            ],
+            [
+              -0.6564583,
+              43.7686111
+            ],
+            [
+              -0.6456553,
+              43.7636823
+            ],
+            [
+              -0.6350403,
+              43.7586184
+            ],
+            [
+              -0.6240829,
+              43.7539515
+            ],
+            [
+              -0.6128114,
+              43.7496937
+            ],
+            [
+              -0.6012552,
+              43.7458561
+            ],
+            [
+              -0.5894442,
+              43.7424485
+            ],
+            [
+              -0.577409,
+              43.7394799
+            ],
+            [
+              -0.5651807,
+              43.7369578
+            ],
+            [
+              -0.552791,
+              43.7348888
+            ],
+            [
+              -0.540272,
+              43.7332782
+            ],
+            [
+              -0.5276561,
+              43.7321302
+            ],
+            [
+              -0.5149758,
+              43.7314478
+            ],
+            [
+              -0.502264,
+              43.7312328
+            ],
+            [
+              -0.4895535,
+              43.7314856
+            ],
+            [
+              -0.4768772,
+              43.7322057
+            ],
+            [
+              -0.4642679,
+              43.7333912
+            ],
+            [
+              -0.4516667,
+              43.7347222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-alpha-3",
+      "properties": {
+        "id": "256-26-zrt-antares-alpha-3",
+        "name": "ZRT ANTARES ALPHA 3",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "FL 085",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 11,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.2702778,
+              44.4833333
+            ],
+            [
+              3.1105556,
+              44.4344444
+            ],
+            [
+              2.9644444,
+              44.7216667
+            ],
+            [
+              2.7538889,
+              44.8808333
+            ],
+            [
+              2.6941667,
+              44.9283333
+            ],
+            [
+              2.8163889,
+              45.0086111
+            ],
+            [
+              2.9166667,
+              44.9333333
+            ],
+            [
+              3.1166667,
+              44.7830556
+            ],
+            [
+              3.2702778,
+              44.4833333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-alpha-2",
+      "properties": {
+        "id": "256-26-zrt-antares-alpha-2",
+        "name": "ZRT ANTARES ALPHA 2",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "FL 085",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 11,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.3916667,
+              43.8833333
+            ],
+            [
+              3.2627778,
+              44.1366667
+            ],
+            [
+              3.1105556,
+              44.4344444
+            ],
+            [
+              3.2702778,
+              44.4833333
+            ],
+            [
+              3.4258333,
+              44.1891667
+            ],
+            [
+              3.5566667,
+              43.9355556
+            ],
+            [
+              3.5791667,
+              43.8916667
+            ],
+            [
+              3.5938889,
+              43.7
+            ],
+            [
+              3.6011111,
+              43.6872222
+            ],
+            [
+              3.6166667,
+              43.6583333
+            ],
+            [
+              3.6363667,
+              43.5368167
+            ],
+            [
+              3.5358306,
+              43.5570611
+            ],
+            [
+              3.525,
+              43.6527778
+            ],
+            [
+              3.3916667,
+              43.8833333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zrt-antares-alpha-1",
+      "properties": {
+        "id": "256-26-zrt-antares-alpha-1",
+        "name": "ZRT ANTARES ALPHA 1",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "FL 045",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 11,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.5358306,
+              43.5570611
+            ],
+            [
+              3.6363667,
+              43.5368167
+            ],
+            [
+              3.6583333,
+              43.3958333
+            ],
+            [
+              3.6988889,
+              43.3055556
+            ],
+            [
+              3.5638889,
+              43.3055556
+            ],
+            [
+              3.5358306,
+              43.5570611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "256-26-zdt-antares-yankee",
+      "properties": {
+        "id": "256-26-zdt-antares-yankee",
+        "name": "ZDT ANTARES YANKEE",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "256/26",
+        "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+        "validFrom": "2027-01-25T00:00:00Z",
+        "validTo": "2027-02-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT ANTARES ZOULOU 1 - Du 25 janvier 2027 au 19 février 2027 de 0900 à 1315 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 2 - Du 25 janvier 2027 au 19 février 2027 de 0915 à 1330 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT ANTARES ZOULOU 3 - Du 25 janvier 2027 au 19 février 2027 de 0930 à 1345 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM à J-2 ouvré avant 1000z ZRT/ZDT ANTARES ZOULOU 4 - Du 25 janvier 2027 au 19 février 2027 de 0945 à 1400 tous les jours sauf Samedi, Dimanche et jours fériés Activable par NOTAM Activable par NOTAM à J-2 ouvré avant 1000z FR Page 2/22 © SIA --- PAGE 3 --- SUP AIP 256/26 Date de publication : 10 DEC 2026",
+        "lowerLimit": "FL 195",
+        "upperLimit": "FL 295",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 9,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "118773c9d57cea37cad4",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "MARSEILLE CONTROLE : 133,875 MHz 130,950 MHz | FANNY CTL (CCMAR Méditerranée) : 127,975 MHz 118,500 MHz | RAKI (CDC de Cinq-Mars-la-Pile) : 143,550 MHz 317,500 MHz | RAMBERT (CDC de Lyon Mont Verdun) : 143,550 MHz 317,500 MHz | MARSEILLE CONTROLE : 135,930 MHz 126,780 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.1666667,
+              42.7666667
+            ],
+            [
+              4.5213889,
+              43.0947222
+            ],
+            [
+              4.3633333,
+              42.7602778
+            ],
+            [
+              5.1666667,
+              42.5344444
+            ],
+            [
+              5.1666667,
+              42.7666667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb4",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb4",
+        "name": "ZRT/ZDT LFDB4",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.8472222,
+              47.6408333
+            ],
+            [
+              -4.5030556,
+              47.8180556
+            ],
+            [
+              -4.2572222,
+              47.7266667
+            ],
+            [
+              -4.5975,
+              47.7277778
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -6.2358333,
+              47.1494444
+            ],
+            [
+              -6.8452778,
+              47.5572222
+            ],
+            [
+              -6.8472222,
+              47.6408333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb33",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb33",
+        "name": "ZRT/ZDT LFDB33",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -4.5975,
+              47.7277778
+            ],
+            [
+              -4.2572222,
+              47.7266667
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb32",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb32",
+        "name": "ZRT/ZDT LFDB32",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.7444444,
+              47.5438889
+            ],
+            [
+              -3.7666667,
+              47.2944444
+            ],
+            [
+              -4.3236111,
+              47.3127778
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -4.2572222,
+              47.7266667
+            ],
+            [
+              -3.7444444,
+              47.5438889
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb31",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb31",
+        "name": "ZRT/ZDT LFDB31",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "medium",
+        "geometryWarnings": [
+          "Exclusion interne non découpée: contour extérieur affiché par prudence."
+        ],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.0208333,
+              47.2491667
+            ],
+            [
+              -3.7666667,
+              47.2944444
+            ],
+            [
+              -3.7444444,
+              47.5438889
+            ],
+            [
+              -3.0208333,
+              47.2491667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb22",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb22",
+        "name": "ZRT/ZDT LFDB22",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "medium",
+        "geometryWarnings": [
+          "Exclusion interne non découpée: contour extérieur affiché par prudence.",
+          "Polygone invalide: Ring Self-intersection[-3.0208333 47.2491667]"
+        ],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.0208333,
+              47.2491667
+            ],
+            [
+              -1.6136111,
+              46.3819444
+            ],
+            [
+              -1.2902778,
+              45.7977778
+            ],
+            [
+              -2.3905556,
+              45.9855556
+            ],
+            [
+              -2.6344444,
+              45.9591667
+            ],
+            [
+              -2.8269444,
+              45.7838889
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -3.1827778,
+              45.7444444
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -4.6841667,
+              46.8677778
+            ],
+            [
+              -4.3236111,
+              47.3127778
+            ],
+            [
+              -3.7666667,
+              47.2944444
+            ],
+            [
+              -3.0208333,
+              47.2491667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zrt-zdt-lfdb21",
+      "properties": {
+        "id": "255-26-zrt-zdt-lfdb21",
+        "name": "ZRT/ZDT LFDB21",
+        "zoneType": "ZRT/ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [
+          "Polygone invalide: Ring Self-intersection[-1.2902778 45.7977778]"
+        ],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.2902778,
+              45.7977778
+            ],
+            [
+              -1.1722222,
+              45.5608333
+            ],
+            [
+              -1.9333333,
+              45.5611111
+            ],
+            [
+              -1.8911111,
+              45.6833333
+            ],
+            [
+              -2.1325,
+              45.7
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -2.8269444,
+              45.7838889
+            ],
+            [
+              -2.6344444,
+              45.9591667
+            ],
+            [
+              -2.3905556,
+              45.9855556
+            ],
+            [
+              -1.2902778,
+              45.7977778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb7",
+      "properties": {
+        "id": "255-26-zdt-lfdb7",
+        "name": "ZDT LFDB7",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.2427778,
+              45.7636111
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -4.3508333,
+              44.3983333
+            ],
+            [
+              -7.045,
+              44.8527778
+            ],
+            [
+              -7.2427778,
+              45.7636111
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb6",
+      "properties": {
+        "id": "255-26-zdt-lfdb6",
+        "name": "ZDT LFDB6",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -4.6841667,
+              46.8677778
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -6.2358333,
+              47.1494444
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb5",
+      "properties": {
+        "id": "255-26-zdt-lfdb5",
+        "name": "ZDT LFDB5",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.8472222,
+              47.6408333
+            ],
+            [
+              -6.8452778,
+              47.5572222
+            ],
+            [
+              -6.2358333,
+              47.1494444
+            ],
+            [
+              -8.0,
+              46.9577778
+            ],
+            [
+              -8.0,
+              47.5286111
+            ],
+            [
+              -6.8472222,
+              47.6408333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb24",
+      "properties": {
+        "id": "255-26-zdt-lfdb24",
+        "name": "ZDT LFDB24",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.1325,
+              45.7
+            ],
+            [
+              -2.4608333,
+              45.5225
+            ],
+            [
+              -2.8855556,
+              45.2930556
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -2.1325,
+              45.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb23",
+      "properties": {
+        "id": "255-26-zdt-lfdb23",
+        "name": "ZDT LFDB23",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [
+          "Polygone invalide: Self-intersection[-4.3236111 47.3127778]"
+        ],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.3236111,
+              47.3127778
+            ],
+            [
+              -4.6841667,
+              46.8677778
+            ],
+            [
+              -4.6333333,
+              47.3155556
+            ],
+            [
+              -4.3236111,
+              47.3127778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb15",
+      "properties": {
+        "id": "255-26-zdt-lfdb15",
+        "name": "ZDT LFDB15",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [
+          "Polygone invalide: Ring Self-intersection[-2.1325 45.7]"
+        ],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.8280556,
+              45.7694444
+            ],
+            [
+              -4.2563889,
+              45.3772222
+            ],
+            [
+              -4.2172222,
+              45.7833333
+            ],
+            [
+              -3.8280556,
+              45.7694444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb14",
+      "properties": {
+        "id": "255-26-zdt-lfdb14",
+        "name": "ZDT LFDB14",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.4438889,
+              45.7552778
+            ],
+            [
+              -3.6977778,
+              45.5275
+            ],
+            [
+              -3.9847222,
+              45.2705556
+            ],
+            [
+              -3.8813889,
+              44.2947222
+            ],
+            [
+              -4.0002778,
+              44.3333333
+            ],
+            [
+              -4.3508333,
+              44.3983333
+            ],
+            [
+              -4.2563889,
+              45.3772222
+            ],
+            [
+              -3.8280556,
+              45.7694444
+            ],
+            [
+              -3.4438889,
+              45.7552778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb13",
+      "properties": {
+        "id": "255-26-zdt-lfdb13",
+        "name": "ZDT LFDB13",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.6977778,
+              45.5275
+            ],
+            [
+              -3.8813889,
+              44.2947222
+            ],
+            [
+              -3.9847222,
+              45.2705556
+            ],
+            [
+              -3.6977778,
+              45.5275
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb12",
+      "properties": {
+        "id": "255-26-zdt-lfdb12",
+        "name": "ZDT LFDB12",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -3.1827778,
+              45.7444444
+            ],
+            [
+              -3.5502778,
+              45.305
+            ],
+            [
+              -3.8766667,
+              44.3019444
+            ],
+            [
+              -3.8813889,
+              44.2947222
+            ],
+            [
+              -3.6977778,
+              45.5275
+            ],
+            [
+              -3.4438889,
+              45.7552778
+            ],
+            [
+              -3.1827778,
+              45.7444444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "255-26-zdt-lfdb11",
+      "properties": {
+        "id": "255-26-zdt-lfdb11",
+        "name": "ZDT LFDB11",
+        "zoneType": "ZDT",
+        "beta": true,
+        "supAip": "255/26",
+        "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+        "validFrom": "2027-01-22T00:00:00Z",
+        "validTo": "2028-01-19T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Les ZRT / ZDT seront activées conformément aux hypothèses d'emploi définies dans un protocole national spécifique à l'exploitation de ces zones. TOUTES LES ZONES - Du 22 janvier 2027 au 19 janvier 2028 H24 Activable par NOTAM avec préavis à J-7 FR Page 2/10 © SIA --- PAGE 3 --- SUP AIP AIRAC 255/26 Date AIRAC : 21 JAN 2027 Date de publication : 10 DEC 2026",
+        "lowerLimit": "SFC",
+        "upperLimit": "UNL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 3,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "4f9fce325c3b025be08a",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "AQUITAINE INFO : 120,575 MHz | CAZAUX APP : 119,600 MHz 275,300 MHz | IROISE INFO : 138,825 MHz 119,575 MHz | NANTES INFO : 122,800 MHz | LA ROCHELLE INFO : 124,205 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.8330556,
+              45.7327778
+            ],
+            [
+              -2.8855556,
+              45.2927778
+            ],
+            [
+              -3.0297222,
+              44.0786111
+            ],
+            [
+              -2.9125,
+              43.9736111
+            ],
+            [
+              -3.8813889,
+              44.2947222
+            ],
+            [
+              -3.8766667,
+              44.3019444
+            ],
+            [
+              -3.5502778,
+              45.305
+            ],
+            [
+              -3.1827778,
+              45.7444444
+            ],
+            [
+              -2.8330556,
+              45.7327778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "254-26-zrt-bourges",
+      "properties": {
+        "id": "254-26-zrt-bourges",
+        "name": "ZRT BOURGES",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "254/26",
+        "title": "Création d'une Zone Réglementée Temporaire (ZRT) 'DRONE BOURGES' au profit de vols d'aéronefs sans équipage sur l'aérodrome de Bourges LFLD.",
+        "validFrom": "2027-01-04T00:00:00Z",
+        "validTo": "2027-12-31T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "ZRT BOURGES - Du 04 janvier 2027 au 31 décembre 2027 Activable de 0700 à 1800 tous les jours sauf Vendredi, Samedi, Dimanche et jours fériés - (HOR ETE : - 1HR). Activable (3 jours maximum par semaine) par NOTAM avec préavis de 72 h - Uniquement pendant les horaires de fonctionnement du service ATS LFLD",
+        "lowerLimit": "SFC",
+        "upperLimit": "2000 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099795/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 2,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "e42a480f63bc9ef96409",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "BOURGES INFO : 119,605 MHz | AVORD APP : 119,700 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.37,
+              47.0774888
+            ],
+            [
+              2.3715996,
+              47.0774531
+            ],
+            [
+              2.3731923,
+              47.0773462
+            ],
+            [
+              2.3747713,
+              47.0771686
+            ],
+            [
+              2.3763299,
+              47.0769211
+            ],
+            [
+              2.3778613,
+              47.0766046
+            ],
+            [
+              2.3793591,
+              47.0762206
+            ],
+            [
+              2.3808167,
+              47.0757706
+            ],
+            [
+              2.382228,
+              47.0752567
+            ],
+            [
+              2.3835869,
+              47.074681
+            ],
+            [
+              2.3848875,
+              47.074046
+            ],
+            [
+              2.3861244,
+              47.0733544
+            ],
+            [
+              2.3872921,
+              47.0726092
+            ],
+            [
+              2.3883858,
+              47.0718136
+            ],
+            [
+              2.3894007,
+              47.0709709
+            ],
+            [
+              2.3903324,
+              47.0700848
+            ],
+            [
+              2.3911771,
+              47.0691591
+            ],
+            [
+              2.391931,
+              47.0681978
+            ],
+            [
+              2.392591,
+              47.0672049
+            ],
+            [
+              2.3931542,
+              47.0661847
+            ],
+            [
+              2.3936182,
+              47.0651416
+            ],
+            [
+              2.393981,
+              47.0640801
+            ],
+            [
+              2.3942412,
+              47.0630047
+            ],
+            [
+              2.3943975,
+              47.0619201
+            ],
+            [
+              2.3944494,
+              47.0608307
+            ],
+            [
+              2.3943965,
+              47.0597414
+            ],
+            [
+              2.3942392,
+              47.0586568
+            ],
+            [
+              2.3939781,
+              47.0575815
+            ],
+            [
+              2.3936144,
+              47.0565202
+            ],
+            [
+              2.3931495,
+              47.0554773
+            ],
+            [
+              2.3925856,
+              47.0544574
+            ],
+            [
+              2.3919249,
+              47.0534647
+            ],
+            [
+              2.3911705,
+              47.0525037
+            ],
+            [
+              2.3903254,
+              47.0515783
+            ],
+            [
+              2.3893933,
+              47.0506925
+            ],
+            [
+              2.3883782,
+              47.0498502
+            ],
+            [
+              2.3872845,
+              47.0490549
+            ],
+            [
+              2.3861168,
+              47.04831
+            ],
+            [
+              2.3848801,
+              47.0476187
+            ],
+            [
+              2.3835798,
+              47.046984
+            ],
+            [
+              2.3822214,
+              47.0464087
+            ],
+            [
+              2.3808107,
+              47.045895
+            ],
+            [
+              2.3793537,
+              47.0454453
+            ],
+            [
+              2.3778567,
+              47.0450615
+            ],
+            [
+              2.3763261,
+              47.0447452
+            ],
+            [
+              2.3747684,
+              47.0444978
+            ],
+            [
+              2.3731903,
+              47.0443203
+            ],
+            [
+              2.3715986,
+              47.0442135
+            ],
+            [
+              2.37,
+              47.0441779
+            ],
+            [
+              2.3684014,
+              47.0442135
+            ],
+            [
+              2.3668097,
+              47.0443203
+            ],
+            [
+              2.3652316,
+              47.0444978
+            ],
+            [
+              2.3636739,
+              47.0447452
+            ],
+            [
+              2.3621433,
+              47.0450615
+            ],
+            [
+              2.3606463,
+              47.0454453
+            ],
+            [
+              2.3591893,
+              47.045895
+            ],
+            [
+              2.3577786,
+              47.0464087
+            ],
+            [
+              2.3564202,
+              47.046984
+            ],
+            [
+              2.3551199,
+              47.0476187
+            ],
+            [
+              2.3538832,
+              47.04831
+            ],
+            [
+              2.3527155,
+              47.0490549
+            ],
+            [
+              2.3516218,
+              47.0498502
+            ],
+            [
+              2.3506067,
+              47.0506925
+            ],
+            [
+              2.3496746,
+              47.0515783
+            ],
+            [
+              2.3488295,
+              47.0525037
+            ],
+            [
+              2.3480751,
+              47.0534647
+            ],
+            [
+              2.3474144,
+              47.0544574
+            ],
+            [
+              2.3468505,
+              47.0554773
+            ],
+            [
+              2.3463856,
+              47.0565202
+            ],
+            [
+              2.3460219,
+              47.0575815
+            ],
+            [
+              2.3457608,
+              47.0586568
+            ],
+            [
+              2.3456035,
+              47.0597414
+            ],
+            [
+              2.3455506,
+              47.0608307
+            ],
+            [
+              2.3456025,
+              47.0619201
+            ],
+            [
+              2.3457588,
+              47.0630047
+            ],
+            [
+              2.346019,
+              47.0640801
+            ],
+            [
+              2.3463818,
+              47.0651416
+            ],
+            [
+              2.3468458,
+              47.0661847
+            ],
+            [
+              2.347409,
+              47.0672049
+            ],
+            [
+              2.348069,
+              47.0681978
+            ],
+            [
+              2.3488229,
+              47.0691591
+            ],
+            [
+              2.3496676,
+              47.0700848
+            ],
+            [
+              2.3505993,
+              47.0709709
+            ],
+            [
+              2.3516142,
+              47.0718136
+            ],
+            [
+              2.3527079,
+              47.0726092
+            ],
+            [
+              2.3538756,
+              47.0733544
+            ],
+            [
+              2.3551125,
+              47.074046
+            ],
+            [
+              2.3564131,
+              47.074681
+            ],
+            [
+              2.357772,
+              47.0752567
+            ],
+            [
+              2.3591833,
+              47.0757706
+            ],
+            [
+              2.3606409,
+              47.0762206
+            ],
+            [
+              2.3621387,
+              47.0766046
+            ],
+            [
+              2.3636701,
+              47.0769211
+            ],
+            [
+              2.3652287,
+              47.0771686
+            ],
+            [
+              2.3668077,
+              47.0773462
+            ],
+            [
+              2.3684004,
+              47.0774531
+            ],
+            [
+              2.37,
+              47.0774888
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "253-26-zrt-fsi-somme-2",
+      "properties": {
+        "id": "253-26-zrt-fsi-somme-2",
+        "name": "ZRT FSI Somme 2",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "253/26",
+        "title": "Zones au profit d' aéronefs des FSI sans équipage à bord, dans le Pas de Calais (62) et la Baie de Somme (80)",
+        "validFrom": "2026-12-24T00:00:00Z",
+        "validTo": "2027-12-31T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Activation dérogatoire possible, H24, avec un préavis de 30 minutes, en cas de force majeure ou de besoins opérationnels prioritaires au profit des forces de sécurité intérieure (FSI : Police nationale, Gendarmerie nationale et les Douanes). TOUTES LES ZONES - Du 24 décembre 2026 au 31 décembre 2027 H24 Activable par NOTAM avec préavis de 24 h",
+        "lowerLimit": "SFC",
+        "upperLimit": "1500 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099793/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "d27615bc863b7000791b",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "LILLE INFO : 132,540 MHz 132,610 MHz | CALAIS INFO : 119,485 MHz (pendant HOR ATS) | LE TOUQUET TWR : 118,455 MHz (pendant HOR ATS) | LILLE APP : 120,275 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5936111,
+              50.2816667
+            ],
+            [
+              1.6891667,
+              50.2491667
+            ],
+            [
+              1.6972222,
+              50.17
+            ],
+            [
+              1.5352778,
+              50.1777778
+            ],
+            [
+              1.5936111,
+              50.2816667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "253-26-zrt-fsi-somme-1",
+      "properties": {
+        "id": "253-26-zrt-fsi-somme-1",
+        "name": "ZRT FSI Somme 1",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "253/26",
+        "title": "Zones au profit d' aéronefs des FSI sans équipage à bord, dans le Pas de Calais (62) et la Baie de Somme (80)",
+        "validFrom": "2026-12-24T00:00:00Z",
+        "validTo": "2027-12-31T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Activation dérogatoire possible, H24, avec un préavis de 30 minutes, en cas de force majeure ou de besoins opérationnels prioritaires au profit des forces de sécurité intérieure (FSI : Police nationale, Gendarmerie nationale et les Douanes). TOUTES LES ZONES - Du 24 décembre 2026 au 31 décembre 2027 H24 Activable par NOTAM avec préavis de 24 h",
+        "lowerLimit": "SFC",
+        "upperLimit": "1500 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099793/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "d27615bc863b7000791b",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "LILLE INFO : 132,540 MHz 132,610 MHz | CALAIS INFO : 119,485 MHz (pendant HOR ATS) | LE TOUQUET TWR : 118,455 MHz (pendant HOR ATS) | LILLE APP : 120,275 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.4377778,
+              50.1341667
+            ],
+            [
+              1.5630556,
+              50.3883333
+            ],
+            [
+              1.6377778,
+              50.36
+            ],
+            [
+              1.5063889,
+              50.1261111
+            ],
+            [
+              1.4377778,
+              50.1341667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "253-26-zrt-fsi-cap-gris-nez-sud",
+      "properties": {
+        "id": "253-26-zrt-fsi-cap-gris-nez-sud",
+        "name": "ZRT FSI Cap Gris Nez Sud",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "253/26",
+        "title": "Zones au profit d' aéronefs des FSI sans équipage à bord, dans le Pas de Calais (62) et la Baie de Somme (80)",
+        "validFrom": "2026-12-24T00:00:00Z",
+        "validTo": "2027-12-31T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Activation dérogatoire possible, H24, avec un préavis de 30 minutes, en cas de force majeure ou de besoins opérationnels prioritaires au profit des forces de sécurité intérieure (FSI : Police nationale, Gendarmerie nationale et les Douanes). TOUTES LES ZONES - Du 24 décembre 2026 au 31 décembre 2027 H24 Activable par NOTAM avec préavis de 24 h",
+        "lowerLimit": "SFC",
+        "upperLimit": "1500 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099793/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "d27615bc863b7000791b",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "LILLE INFO : 132,540 MHz 132,610 MHz | CALAIS INFO : 119,485 MHz (pendant HOR ATS) | LE TOUQUET TWR : 118,455 MHz (pendant HOR ATS) | LILLE APP : 120,275 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5625,
+              50.8833333
+            ],
+            [
+              1.55,
+              50.8702778
+            ],
+            [
+              1.5505556,
+              50.8494444
+            ],
+            [
+              1.5702778,
+              50.7936111
+            ],
+            [
+              1.5852778,
+              50.7388889
+            ],
+            [
+              1.6641667,
+              50.7402778
+            ],
+            [
+              1.675,
+              50.8533333
+            ],
+            [
+              1.5625,
+              50.8833333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "253-26-zrt-fsi-cap-gris-nez-nord",
+      "properties": {
+        "id": "253-26-zrt-fsi-cap-gris-nez-nord",
+        "name": "ZRT FSI Cap Gris Nez Nord",
+        "zoneType": "ZRT",
+        "beta": true,
+        "supAip": "253/26",
+        "title": "Zones au profit d' aéronefs des FSI sans équipage à bord, dans le Pas de Calais (62) et la Baie de Somme (80)",
+        "validFrom": "2026-12-24T00:00:00Z",
+        "validTo": "2027-12-31T23:59:59Z",
+        "activationMode": "notam",
+        "activationText": "Activation dérogatoire possible, H24, avec un préavis de 30 minutes, en cas de force majeure ou de besoins opérationnels prioritaires au profit des forces de sécurité intérieure (FSI : Police nationale, Gendarmerie nationale et les Douanes). TOUTES LES ZONES - Du 24 décembre 2026 au 31 décembre 2027 H24 Activable par NOTAM avec préavis de 24 h",
+        "lowerLimit": "SFC",
+        "upperLimit": "1500 ft AMSL",
+        "verticalLimitsExtracted": true,
+        "verticalLimitNotice": null,
+        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099793/",
+        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
+        "sourcePageNumber": 4,
+        "dataScope": "auto-sia",
+        "geometrySource": "automatic-layout-v3",
+        "geometryConfidence": "high",
+        "geometryWarnings": [],
+        "sourceFingerprint": "d27615bc863b7000791b",
+        "parserVersion": "capclair-supaip-parser-3.0.3",
+        "frequency": "LILLE INFO : 132,540 MHz 132,610 MHz | CALAIS INFO : 119,485 MHz (pendant HOR ATS) | LE TOUQUET TWR : 118,455 MHz (pendant HOR ATS) | LILLE APP : 120,275 MHz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5619444,
+              50.8833333
+            ],
+            [
+              1.5805556,
+              50.8969444
+            ],
+            [
+              1.6263889,
+              50.9036111
+            ],
+            [
+              1.74,
+              50.9666667
+            ],
+            [
+              1.7647222,
+              50.9725
+            ],
+            [
+              1.8080556,
+              50.9419444
+            ],
+            [
+              1.7622222,
+              50.9113889
+            ],
+            [
+              1.7598488,
+              50.9122568
+            ],
+            [
+              1.7573659,
+              50.9129943
+            ],
+            [
+              1.7548256,
+              50.9136496
+            ],
+            [
+              1.7522347,
+              50.9142207
+            ],
+            [
+              1.7496002,
+              50.9147062
+            ],
+            [
+              1.7469292,
+              50.9151046
+            ],
+            [
+              1.744229,
+              50.9154151
+            ],
+            [
+              1.7415068,
+              50.9156366
+            ],
+            [
+              1.73877,
+              50.9157686
+            ],
+            [
+              1.736026,
+              50.9158108
+            ],
+            [
+              1.7332823,
+              50.9157631
+            ],
+            [
+              1.7305462,
+              50.9156255
+            ],
+            [
+              1.7278251,
+              50.9153984
+            ],
+            [
+              1.7251265,
+              50.9150825
+            ],
+            [
+              1.7224575,
+              50.9146786
+            ],
+            [
+              1.7198255,
+              50.9141878
+            ],
+            [
+              1.7172376,
+              50.9136114
+            ],
+            [
+              1.7147006,
+              50.912951
+            ],
+            [
+              1.7122216,
+              50.9122084
+            ],
+            [
+              1.7098072,
+              50.9113855
+            ],
+            [
+              1.7074638,
+              50.9104847
+            ],
+            [
+              1.705198,
+              50.9095083
+            ],
+            [
+              1.7030157,
+              50.908459
+            ],
+            [
+              1.7009228,
+              50.9073396
+            ],
+            [
+              1.6989251,
+              50.9061531
+            ],
+            [
+              1.6970279,
+              50.9049028
+            ],
+            [
+              1.6952364,
+              50.903592
+            ],
+            [
+              1.6935552,
+              50.9022243
+            ],
+            [
+              1.6919891,
+              50.9008034
+            ],
+            [
+              1.6905422,
+              50.899333
+            ],
+            [
+              1.6892184,
+              50.8978173
+            ],
+            [
+              1.6880213,
+              50.8962602
+            ],
+            [
+              1.6869541,
+              50.894666
+            ],
+            [
+              1.6860197,
+              50.8930389
+            ],
+            [
+              1.6852205,
+              50.8913835
+            ],
+            [
+              1.6845588,
+              50.8897041
+            ],
+            [
+              1.6840362,
+              50.8880053
+            ],
+            [
+              1.6836542,
+              50.8862917
+            ],
+            [
+              1.6834139,
+              50.8845678
+            ],
+            [
+              1.6833157,
+              50.8828385
+            ],
+            [
+              1.6833601,
+              50.8811082
+            ],
+            [
+              1.6835468,
+              50.8793817
+            ],
+            [
+              1.6838754,
+              50.8776637
+            ],
+            [
+              1.6843448,
+              50.8759587
+            ],
+            [
+              1.6849539,
+              50.8742715
+            ],
+            [
+              1.685701,
+              50.8726064
+            ],
+            [
+              1.6865841,
+              50.8709681
+            ],
+            [
+              1.6876007,
+              50.869361
+            ],
+            [
+              1.6887482,
+              50.8677893
+            ],
+            [
+              1.6900233,
+              50.8662573
+            ],
+            [
+              1.6836111,
+              50.8616667
+            ],
+            [
+              1.675,
+              50.8533333
+            ],
+            [
+              1.5619444,
+              50.8833333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "252-26-zrt-zdt-lima-2",
       "properties": {
         "id": "252-26-zrt-zdt-lima-2",
@@ -17360,602 +20341,6 @@
     },
     {
       "type": "Feature",
-      "id": "185-26-zrt-semnoz",
-      "properties": {
-        "id": "185-26-zrt-semnoz",
-        "name": "ZRT SEMNOZ",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "185/26",
-        "title": "Création de 4 Zones Réglementées Temporaires (ZRT) pour l’exercice VOLOPS 26-02",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "ZRT ACTIVABLE 1 seule ZRT pourra être activée à la fois TOUTES LES ZONES - Du 14 septembre 2026 au 25 septembre 2026 Activable de SS+30 à SR-30 - Du 12 octobre 2026 au 23 octobre 2026 Activable de SS+30 à SR-30 - Du 23 novembre 2026 au 03 décembre 2026 Activable de SS+30 à SR-30",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 050",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077198/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "09b1da9444a9ebc05063",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CHAMBERY TWR : 118,305 MHz | CHAMBERY INFO : 123,705 MHz | LYON INFO : 135,530 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              6.0516667,
-              45.8136111
-            ],
-            [
-              6.1086111,
-              45.8119444
-            ],
-            [
-              6.1111111,
-              45.7797222
-            ],
-            [
-              6.0388889,
-              45.7744444
-            ],
-            [
-              6.0516667,
-              45.8136111
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "185-26-zrt-ecole",
-      "properties": {
-        "id": "185-26-zrt-ecole",
-        "name": "ZRT ECOLE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "185/26",
-        "title": "Création de 4 Zones Réglementées Temporaires (ZRT) pour l’exercice VOLOPS 26-02",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "ZRT ACTIVABLE 1 seule ZRT pourra être activée à la fois TOUTES LES ZONES - Du 14 septembre 2026 au 25 septembre 2026 Activable de SS+30 à SR-30 - Du 12 octobre 2026 au 23 octobre 2026 Activable de SS+30 à SR-30 - Du 23 novembre 2026 au 03 décembre 2026 Activable de SS+30 à SR-30",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 065",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077198/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "09b1da9444a9ebc05063",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CHAMBERY TWR : 118,305 MHz | CHAMBERY INFO : 123,705 MHz | LYON INFO : 135,530 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              6.1675,
-              45.6835864
-            ],
-            [
-              6.1709303,
-              45.6835079
-            ],
-            [
-              6.1743459,
-              45.6832727
-            ],
-            [
-              6.1777322,
-              45.6828819
-            ],
-            [
-              6.1810745,
-              45.6823371
-            ],
-            [
-              6.1843586,
-              45.6816406
-            ],
-            [
-              6.1875704,
-              45.6807954
-            ],
-            [
-              6.190696,
-              45.6798053
-            ],
-            [
-              6.1937222,
-              45.6786743
-            ],
-            [
-              6.1966359,
-              45.6774074
-            ],
-            [
-              6.1994246,
-              45.67601
-            ],
-            [
-              6.2020764,
-              45.6744881
-            ],
-            [
-              6.2045799,
-              45.6728482
-            ],
-            [
-              6.2069245,
-              45.6710974
-            ],
-            [
-              6.2091,
-              45.6692431
-            ],
-            [
-              6.2110971,
-              45.6672933
-            ],
-            [
-              6.2129073,
-              45.6652564
-            ],
-            [
-              6.2145229,
-              45.6631411
-            ],
-            [
-              6.215937,
-              45.6609565
-            ],
-            [
-              6.2171435,
-              45.6587119
-            ],
-            [
-              6.2181373,
-              45.6564169
-            ],
-            [
-              6.2189141,
-              45.6540814
-            ],
-            [
-              6.2194707,
-              45.6517154
-            ],
-            [
-              6.2198047,
-              45.649329
-            ],
-            [
-              6.2199147,
-              45.6469325
-            ],
-            [
-              6.2198002,
-              45.644536
-            ],
-            [
-              6.2194619,
-              45.6421499
-            ],
-            [
-              6.218901,
-              45.6397844
-            ],
-            [
-              6.2181201,
-              45.6374496
-            ],
-            [
-              6.2171226,
-              45.6351555
-            ],
-            [
-              6.2159128,
-              45.6329119
-            ],
-            [
-              6.2144957,
-              45.6307285
-            ],
-            [
-              6.2128776,
-              45.6286145
-            ],
-            [
-              6.2110654,
-              45.626579
-            ],
-            [
-              6.2090668,
-              45.6246307
-            ],
-            [
-              6.2068905,
-              45.622778
-            ],
-            [
-              6.2045457,
-              45.6210287
-            ],
-            [
-              6.2020424,
-              45.6193904
-            ],
-            [
-              6.1993915,
-              45.61787
-            ],
-            [
-              6.1966042,
-              45.6164741
-            ],
-            [
-              6.1936925,
-              45.6152086
-            ],
-            [
-              6.1906688,
-              45.6140789
-            ],
-            [
-              6.1875461,
-              45.6130899
-            ],
-            [
-              6.1843377,
-              45.6122458
-            ],
-            [
-              6.1810574,
-              45.6115502
-            ],
-            [
-              6.177719,
-              45.6110061
-            ],
-            [
-              6.1743371,
-              45.6106158
-            ],
-            [
-              6.1709259,
-              45.6103809
-            ],
-            [
-              6.1675,
-              45.6103025
-            ],
-            [
-              6.1640741,
-              45.6103809
-            ],
-            [
-              6.1606629,
-              45.6106158
-            ],
-            [
-              6.157281,
-              45.6110061
-            ],
-            [
-              6.1539426,
-              45.6115502
-            ],
-            [
-              6.1506623,
-              45.6122458
-            ],
-            [
-              6.1474539,
-              45.6130899
-            ],
-            [
-              6.1443312,
-              45.6140789
-            ],
-            [
-              6.1413075,
-              45.6152086
-            ],
-            [
-              6.1383958,
-              45.6164741
-            ],
-            [
-              6.1356085,
-              45.61787
-            ],
-            [
-              6.1329576,
-              45.6193904
-            ],
-            [
-              6.1304543,
-              45.6210287
-            ],
-            [
-              6.1281095,
-              45.622778
-            ],
-            [
-              6.1259332,
-              45.6246307
-            ],
-            [
-              6.1239346,
-              45.626579
-            ],
-            [
-              6.1221224,
-              45.6286145
-            ],
-            [
-              6.1205043,
-              45.6307285
-            ],
-            [
-              6.1190872,
-              45.6329119
-            ],
-            [
-              6.1178774,
-              45.6351555
-            ],
-            [
-              6.1168799,
-              45.6374496
-            ],
-            [
-              6.116099,
-              45.6397844
-            ],
-            [
-              6.1155381,
-              45.6421499
-            ],
-            [
-              6.1151998,
-              45.644536
-            ],
-            [
-              6.1150853,
-              45.6469325
-            ],
-            [
-              6.1151953,
-              45.649329
-            ],
-            [
-              6.1155293,
-              45.6517154
-            ],
-            [
-              6.1160859,
-              45.6540814
-            ],
-            [
-              6.1168627,
-              45.6564169
-            ],
-            [
-              6.1178565,
-              45.6587119
-            ],
-            [
-              6.119063,
-              45.6609565
-            ],
-            [
-              6.1204771,
-              45.6631411
-            ],
-            [
-              6.1220927,
-              45.6652564
-            ],
-            [
-              6.1239029,
-              45.6672933
-            ],
-            [
-              6.1259,
-              45.6692431
-            ],
-            [
-              6.1280755,
-              45.6710974
-            ],
-            [
-              6.1304201,
-              45.6728482
-            ],
-            [
-              6.1329236,
-              45.6744881
-            ],
-            [
-              6.1355754,
-              45.67601
-            ],
-            [
-              6.1383641,
-              45.6774074
-            ],
-            [
-              6.1412778,
-              45.6786743
-            ],
-            [
-              6.144304,
-              45.6798053
-            ],
-            [
-              6.1474296,
-              45.6807954
-            ],
-            [
-              6.1506414,
-              45.6816406
-            ],
-            [
-              6.1539255,
-              45.6823371
-            ],
-            [
-              6.1572678,
-              45.6828819
-            ],
-            [
-              6.1606541,
-              45.6832727
-            ],
-            [
-              6.1640697,
-              45.6835079
-            ],
-            [
-              6.1675,
-              45.6835864
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "185-26-zrt-cote-182",
-      "properties": {
-        "id": "185-26-zrt-cote-182",
-        "name": "ZRT COTE 182",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "185/26",
-        "title": "Création de 4 Zones Réglementées Temporaires (ZRT) pour l’exercice VOLOPS 26-02",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "ZRT ACTIVABLE 1 seule ZRT pourra être activée à la fois TOUTES LES ZONES - Du 14 septembre 2026 au 25 septembre 2026 Activable de SS+30 à SR-30 - Du 12 octobre 2026 au 23 octobre 2026 Activable de SS+30 à SR-30 - Du 23 novembre 2026 au 03 décembre 2026 Activable de SS+30 à SR-30",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 030",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077198/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "09b1da9444a9ebc05063",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CHAMBERY TWR : 118,305 MHz | CHAMBERY INFO : 123,705 MHz | LYON INFO : 135,530 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              6.0002778,
-              45.5711111
-            ],
-            [
-              6.0094444,
-              45.5572222
-            ],
-            [
-              5.9777778,
-              45.5566667
-            ],
-            [
-              5.97,
-              45.5655556
-            ],
-            [
-              6.0002778,
-              45.5711111
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "185-26-zrt-allevard",
-      "properties": {
-        "id": "185-26-zrt-allevard",
-        "name": "ZRT ALLEVARD",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "185/26",
-        "title": "Création de 4 Zones Réglementées Temporaires (ZRT) pour l’exercice VOLOPS 26-02",
-        "validFrom": "2026-09-14T00:00:00Z",
-        "validTo": "2026-12-03T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "ZRT ACTIVABLE 1 seule ZRT pourra être activée à la fois TOUTES LES ZONES - Du 14 septembre 2026 au 25 septembre 2026 Activable de SS+30 à SR-30 - Du 12 octobre 2026 au 23 octobre 2026 Activable de SS+30 à SR-30 - Du 23 novembre 2026 au 03 décembre 2026 Activable de SS+30 à SR-30",
-        "lowerLimit": "SFC",
-        "upperLimit": "FL 050",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077198/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 2,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "09b1da9444a9ebc05063",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "CHAMBERY TWR : 118,305 MHz | CHAMBERY INFO : 123,705 MHz | LYON INFO : 135,530 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              6.15,
-              45.5127778
-            ],
-            [
-              6.18,
-              45.4230556
-            ],
-            [
-              6.1536111,
-              45.3763889
-            ],
-            [
-              5.9983333,
-              45.3591667
-            ],
-            [
-              6.15,
-              45.5127778
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "182-26-zrt-zdt-xwing",
       "properties": {
         "id": "182-26-zrt-zdt-xwing",
@@ -30713,908 +33098,6 @@
             [
               -3.6166667,
               49.0833333
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-zdt-rade-de-capelle",
-      "properties": {
-        "id": "076-26-zrt-zdt-rade-de-capelle",
-        "name": "ZRT/ZDT RADE DE CAPELLE",
-        "zoneType": "ZRT/ZDT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [
-          "Polygone invalide: Ring Self-intersection[-0.75 49.8291667]"
-        ],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.75,
-              49.8291667
-            ],
-            [
-              -0.4644444,
-              49.8166667
-            ],
-            [
-              -0.9186111,
-              49.5786111
-            ],
-            [
-              -0.8125,
-              49.3805556
-            ],
-            [
-              -0.9183333,
-              49.4230556
-            ],
-            [
-              -1.0333333,
-              49.4361111
-            ],
-            [
-              -1.1180556,
-              49.4308333
-            ],
-            [
-              -1.2305556,
-              49.5347222
-            ],
-            [
-              -1.1833333,
-              49.6111111
-            ],
-            [
-              -1.2,
-              49.6638889
-            ],
-            [
-              -1.2375,
-              49.7083333
-            ],
-            [
-              -1.2083333,
-              49.7416667
-            ],
-            [
-              -0.9583333,
-              49.8208333
-            ],
-            [
-              -0.75,
-              49.8291667
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-zdt-rade-de-caen",
-      "properties": {
-        "id": "076-26-zrt-zdt-rade-de-caen",
-        "name": "ZRT/ZDT RADE DE CAEN",
-        "zoneType": "ZRT/ZDT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [
-          "Polygone invalide: Ring Self-intersection[-1.6361111 50]"
-        ],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.7838889,
-              49.5708333
-            ],
-            [
-              -0.3125,
-              49.5391667
-            ],
-            [
-              -0.0541667,
-              49.3333333
-            ],
-            [
-              -0.2225,
-              49.3213889
-            ],
-            [
-              -0.3666667,
-              49.3680556
-            ],
-            [
-              -0.7655556,
-              49.3833333
-            ],
-            [
-              -0.7838889,
-              49.5708333
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-zdt-dep-port-en-bessin",
-      "properties": {
-        "id": "076-26-zrt-zdt-dep-port-en-bessin",
-        "name": "ZRT/ZDT DEP PORT EN BESSIN",
-        "zoneType": "ZRT/ZDT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.9186111,
-              49.5786111
-            ],
-            [
-              -0.7838889,
-              49.5708333
-            ],
-            [
-              -0.7616667,
-              49.3416667
-            ],
-            [
-              -0.7916667,
-              49.3416667
-            ],
-            [
-              -0.9186111,
-              49.5786111
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-zdt-cap-levy",
-      "properties": {
-        "id": "076-26-zrt-zdt-cap-levy",
-        "name": "ZRT/ZDT CAP LEVY",
-        "zoneType": "ZRT/ZDT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [
-          "Polygone invalide: Ring Self-intersection[-0.9583333 49.8208333]"
-        ],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.9583333,
-              49.8208333
-            ],
-            [
-              -0.9583333,
-              50.0
-            ],
-            [
-              -1.6361111,
-              50.0
-            ],
-            [
-              -1.6361111,
-              49.7333333
-            ],
-            [
-              -1.4852778,
-              49.7333333
-            ],
-            [
-              -1.3638889,
-              49.7463889
-            ],
-            [
-              -1.2530556,
-              49.7208333
-            ],
-            [
-              -1.2375,
-              49.7083333
-            ],
-            [
-              -1.2083333,
-              49.7416667
-            ],
-            [
-              -0.9583333,
-              49.8208333
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-zdt-cap-de-la-hague",
-      "properties": {
-        "id": "076-26-zrt-zdt-cap-de-la-hague",
-        "name": "ZRT/ZDT CAP DE LA HAGUE",
-        "zoneType": "ZRT/ZDT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.6361111,
-              50.0
-            ],
-            [
-              -1.6361111,
-              49.7333333
-            ],
-            [
-              -1.8238889,
-              49.7333333
-            ],
-            [
-              -2.0,
-              49.7652778
-            ],
-            [
-              -2.0,
-              50.0
-            ],
-            [
-              -1.6361111,
-              50.0
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-vauville",
-      "properties": {
-        "id": "076-26-zrt-vauville",
-        "name": "ZRT VAUVILLE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -2.0,
-              49.6719444
-            ],
-            [
-              -1.9386111,
-              49.6591667
-            ],
-            [
-              -1.8994444,
-              49.6425
-            ],
-            [
-              -1.8797222,
-              49.5819444
-            ],
-            [
-              -1.9172222,
-              49.5394444
-            ],
-            [
-              -1.9166667,
-              49.5
-            ],
-            [
-              -2.0,
-              49.5
-            ],
-            [
-              -2.0,
-              49.54
-            ],
-            [
-              -2.0,
-              49.6719444
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-dep-portbail",
-      "properties": {
-        "id": "076-26-zrt-dep-portbail",
-        "name": "ZRT DEP PORTBAIL",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "1000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 6,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.8652778,
-              49.3972222
-            ],
-            [
-              -1.8619444,
-              49.3972222
-            ],
-            [
-              -1.7644444,
-              49.3980556
-            ],
-            [
-              -1.6611111,
-              49.3283333
-            ],
-            [
-              -1.7086111,
-              49.2863889
-            ],
-            [
-              -1.8030556,
-              49.3275
-            ],
-            [
-              -1.8488889,
-              49.36
-            ],
-            [
-              -1.8652778,
-              49.3972222
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-dep-jobourg",
-      "properties": {
-        "id": "076-26-zrt-dep-jobourg",
-        "name": "ZRT DEP JOBOURG",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "1000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 6,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.9119444,
-              49.6783333
-            ],
-            [
-              -1.8572222,
-              49.7394444
-            ],
-            [
-              -1.9105556,
-              49.7491667
-            ],
-            [
-              -1.9325,
-              49.6888889
-            ],
-            [
-              -1.9611111,
-              49.6638889
-            ],
-            [
-              -1.9386111,
-              49.6591667
-            ],
-            [
-              -1.9197222,
-              49.6511111
-            ],
-            [
-              -1.9119444,
-              49.6783333
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-dep-cherbourg",
-      "properties": {
-        "id": "076-26-zrt-dep-cherbourg",
-        "name": "ZRT DEP CHERBOURG",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "1000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 6,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.8238889,
-              49.7333333
-            ],
-            [
-              -1.6913889,
-              49.6972222
-            ],
-            [
-              -1.7019444,
-              49.6752778
-            ],
-            [
-              -1.6716667,
-              49.6505556
-            ],
-            [
-              -1.6288889,
-              49.6455556
-            ],
-            [
-              -1.6016667,
-              49.6477778
-            ],
-            [
-              -1.5741667,
-              49.6577778
-            ],
-            [
-              -1.5669444,
-              49.6869444
-            ],
-            [
-              -1.4852778,
-              49.7333333
-            ],
-            [
-              -1.8238889,
-              49.7333333
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-coutainville",
-      "properties": {
-        "id": "076-26-zrt-coutainville",
-        "name": "ZRT COUTAINVILLE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.8025,
-              49.3275
-            ],
-            [
-              -1.7086111,
-              49.2863889
-            ],
-            [
-              -1.67,
-              49.2225
-            ],
-            [
-              -1.6416667,
-              49.1330556
-            ],
-            [
-              -1.6225,
-              49.0333333
-            ],
-            [
-              -1.6666667,
-              49.0333333
-            ],
-            [
-              -1.8675,
-              49.315
-            ],
-            [
-              -1.8025,
-              49.3275
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-cotentin",
-      "properties": {
-        "id": "076-26-zrt-cotentin",
-        "name": "ZRT COTENTIN",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -2.0,
-              49.5
-            ],
-            [
-              -1.9166667,
-              49.5
-            ],
-            [
-              -1.8941667,
-              49.4705556
-            ],
-            [
-              -1.8661111,
-              49.3988889
-            ],
-            [
-              -1.8488889,
-              49.36
-            ],
-            [
-              -1.8025,
-              49.3275
-            ],
-            [
-              -1.8675,
-              49.315
-            ],
-            [
-              -2.0,
-              49.5
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "076-26-zrt-breville",
-      "properties": {
-        "id": "076-26-zrt-breville",
-        "name": "ZRT BREVILLE",
-        "zoneType": "ZRT",
-        "beta": true,
-        "supAip": "076/26",
-        "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-        "validFrom": "2026-04-27T00:00:00Z",
-        "validTo": "2026-12-09T23:59:59Z",
-        "activationMode": "notam",
-        "activationText": "Zones activables par NOTAM avec un préavis de 24 heures, Activation dérogatoire possible, H24 avec un préavis de 30 minutes, réservée aux cas de force majeure ou aux besoins opérationnels au profit du CENTOPS MANCHE (mission de sûreté, de protection des personnes et des biens). ZRT/ZDT RADE DE CAEN / ZRT/ZDT RADE DE CAPELLE / ZRT/ZDT CAP LEVY / ZRT/ZDT CAP DE LA HAGUE / ZRT VAUVILLE / ZRT COTENTIN / ZRT COUTAINVILLE / ZRT BREVILLE / ZRT/ZDT DEP PORT EN BESSIN / ZRT DEP CHERBOURG / ZRT DEP JOBOURG / ZRT DEP PORTBAIL - Du 27 avril 2026 à 0000 au 26 avril 2027 à 2359 FR Page 3/6 © SIA --- PAGE 4 --- SUP AIP 076/26 Date de publication : 16 APR 2026",
-        "lowerLimit": "SFC",
-        "upperLimit": "2000 ft AMSL",
-        "verticalLimitsExtracted": true,
-        "verticalLimitNotice": null,
-        "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-        "sourcePage": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
-        "sourcePageNumber": 5,
-        "dataScope": "auto-sia",
-        "geometrySource": "automatic-layout-v3",
-        "geometryConfidence": "high",
-        "geometryWarnings": [],
-        "sourceFingerprint": "98ca972e3726ce4245c1",
-        "parserVersion": "capclair-supaip-parser-3.0.3",
-        "frequency": "RENNES INFO (EN FIR BREST) : 134,200 MHz 126,950 MHz | RENNES INFO (EN FIR PARIS) : 120,350 MHz | CHERBOURG INFO : 119,630 MHz | DINARD TWR : 120,150 MHz"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -1.6225,
-              49.0333333
-            ],
-            [
-              -1.6169444,
-              48.9766667
-            ],
-            [
-              -1.6169444,
-              48.9044444
-            ],
-            [
-              -1.6372222,
-              48.8425
-            ],
-            [
-              -1.6038889,
-              48.7947222
-            ],
-            [
-              -1.5969444,
-              48.7483333
-            ],
-            [
-              -1.5358333,
-              48.6888889
-            ],
-            [
-              -1.5455556,
-              48.6625
-            ],
-            [
-              -1.6063889,
-              48.6611111
-            ],
-            [
-              -1.8194444,
-              48.8166667
-            ],
-            [
-              -2.1547222,
-              48.8597222
-            ],
-            [
-              -2.1541667,
-              48.8716667
-            ],
-            [
-              -2.1541667,
-              48.8722222
-            ],
-            [
-              -2.0833333,
-              48.8722222
-            ],
-            [
-              -1.9833333,
-              48.8833333
-            ],
-            [
-              -1.9833333,
-              48.9416667
-            ],
-            [
-              -1.9427778,
-              48.9647222
-            ],
-            [
-              -1.8877778,
-              49.0313889
-            ],
-            [
-              -1.8797222,
-              49.0333333
-            ],
-            [
-              -1.6225,
-              49.0333333
             ]
           ]
         ]
@@ -59136,8 +60619,8 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T11:39:40Z",
-  "datasetGeneratedAt": "2026-12-09T11:39:40Z",
-  "datasetRevision": "bb575656614d2d7cb7c2011e04906e5e6432ba3ef74fa78a5871d384d4eb23d5",
-  "businessContentSha256": "bb575656614d2d7cb7c2011e04906e5e6432ba3ef74fa78a5871d384d4eb23d5"
+  "generatedAt": "2026-12-10T03:18:23Z",
+  "datasetGeneratedAt": "2026-12-10T03:18:23Z",
+  "datasetRevision": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f",
+  "businessContentSha256": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f"
 }

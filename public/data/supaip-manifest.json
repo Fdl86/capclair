@@ -1,12 +1,123 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T11:39:40Z",
-  "datasetGeneratedAt": "2026-12-09T11:39:40Z",
-  "datasetRevision": "bb575656614d2d7cb7c2011e04906e5e6432ba3ef74fa78a5871d384d4eb23d5",
-  "businessContentSha256": "bb575656614d2d7cb7c2011e04906e5e6432ba3ef74fa78a5871d384d4eb23d5",
+  "generatedAt": "2026-12-10T03:18:23Z",
+  "datasetGeneratedAt": "2026-12-10T03:18:23Z",
+  "datasetRevision": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f",
+  "businessContentSha256": "3abfa150d904a0965e56007e013ec4bdc31264eddd6eedf4b57b68a8c7eb2c5f",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
+    {
+      "supAip": "259/26",
+      "title": "AD LFPO - Restriction d’utilisation de l'AD Paris-Orly cause travaux sur piste 06/24",
+      "spatial": false,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099805/",
+      "sourceFingerprint": "4cf68b9059e9dc5cd13f",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "258/26",
+      "title": "Expérimentation du remplacement des consignes particulières hors service ATS",
+      "spatial": false,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099803/",
+      "sourceFingerprint": "1dc80d6a512c936eb010",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "257/26",
+      "title": "Transport expérimental par drones d’analyses biologiques entre l'hôpital Saint-Julien et le CHU Charles Nicolle de Rouen",
+      "spatial": true,
+      "mappedGeometryCount": 1,
+      "expectedNamedGeometryCount": 1,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "complete",
+      "partial": false,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 0,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099801/",
+      "sourceFingerprint": "4f4134ba38f81f8ebee5",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "256/26",
+      "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de l'opération ANTARES 2027",
+      "spatial": true,
+      "mappedGeometryCount": 12,
+      "expectedNamedGeometryCount": 19,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "partial",
+      "partial": true,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 1,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099799/",
+      "sourceFingerprint": "118773c9d57cea37cad4",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "255/26",
+      "title": "Création de Zones Réglementées Temporaires (ZRT) et de zones dangereuses temporaires (ZDT) au profit de la DGA Essais de Missiles, et FBZ associées",
+      "spatial": true,
+      "mappedGeometryCount": 16,
+      "expectedNamedGeometryCount": 16,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "partial",
+      "partial": true,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 1,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099797/",
+      "sourceFingerprint": "4f9fce325c3b025be08a",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "254/26",
+      "title": "Création d'une Zone Réglementée Temporaire (ZRT) 'DRONE BOURGES' au profit de vols d'aéronefs sans équipage sur l'aérodrome de Bourges LFLD.",
+      "spatial": true,
+      "mappedGeometryCount": 1,
+      "expectedNamedGeometryCount": 1,
+      "declaredZoneCount": 1,
+      "missingVerticalCount": 0,
+      "status": "complete",
+      "partial": false,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 0,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099795/",
+      "sourceFingerprint": "e42a480f63bc9ef96409",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
+    {
+      "supAip": "253/26",
+      "title": "Zones au profit d' aéronefs des FSI sans équipage à bord, dans le Pas de Calais (62) et la Baie de Somme (80)",
+      "spatial": true,
+      "mappedGeometryCount": 4,
+      "expectedNamedGeometryCount": 4,
+      "declaredZoneCount": null,
+      "missingVerticalCount": 0,
+      "status": "complete",
+      "partial": false,
+      "conservative": false,
+      "fallback": false,
+      "safetyFallbackFeatureCount": 0,
+      "safetyFallbackFeatureNames": [],
+      "ignoredReferenceObjectCount": 0,
+      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15099793/",
+      "sourceFingerprint": "d27615bc863b7000791b",
+      "parserVersion": "capclair-supaip-parser-3.0.3"
+    },
     {
       "supAip": "252/26",
       "title": "Création de zones réglementées temporaires (ZRT) et de zones dangereuses temporaires (ZDT) pour l’exercice BELOTE 2027-01 dans les FIR et l’UIR France",
@@ -695,38 +806,11 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
-      "supAip": "188/26",
-      "title": "AD LFPG : Restriction d'utilisation pour réhabilitation d'une partie du taxiway d'aire de trafic P3",
-      "spatial": false,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077204/",
-      "sourceFingerprint": "9ae2e898bb8b21ab21c6",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
       "supAip": "187/26",
       "title": "Procédure moteur à LFPG - Restriction de la pratique N-1 ou N-2 moteurs au départ ou arrivé à CDG",
       "spatial": false,
       "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077202/",
       "sourceFingerprint": "b30391ce6e9ef4f00d12",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
-      "supAip": "185/26",
-      "title": "Création de 4 Zones Réglementées Temporaires (ZRT) pour l’exercice VOLOPS 26-02",
-      "spatial": true,
-      "mappedGeometryCount": 4,
-      "expectedNamedGeometryCount": 4,
-      "declaredZoneCount": 4,
-      "missingVerticalCount": 0,
-      "status": "complete",
-      "partial": false,
-      "conservative": false,
-      "fallback": false,
-      "safetyFallbackFeatureCount": 0,
-      "safetyFallbackFeatureNames": [],
-      "ignoredReferenceObjectCount": 0,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15077198/",
-      "sourceFingerprint": "09b1da9444a9ebc05063",
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
@@ -1317,25 +1401,6 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     },
     {
-      "supAip": "076/26",
-      "title": "Création de Zones Réglementées Temporaires (12 ZRT) et de Zones Dangereuses Temporaires (5 ZDT) au proﬁt de vols hors vue d'aéronefs sans équipage à bord en baie de Seine et Cotentin",
-      "spatial": true,
-      "mappedGeometryCount": 12,
-      "expectedNamedGeometryCount": 17,
-      "declaredZoneCount": 17,
-      "missingVerticalCount": 0,
-      "status": "partial",
-      "partial": true,
-      "conservative": false,
-      "fallback": false,
-      "safetyFallbackFeatureCount": 0,
-      "safetyFallbackFeatureNames": [],
-      "ignoredReferenceObjectCount": 0,
-      "sourcePdf": "https://www.sia.aviation-civile.gouv.fr/documents/download/f/d/15043923/",
-      "sourceFingerprint": "98ca972e3726ce4245c1",
-      "parserVersion": "capclair-supaip-parser-3.0.3"
-    },
-    {
       "supAip": "074/26",
       "title": "Création de deux Zones Réglementées Temporaires (ZRT) « AUBIAT-SARDON 1 et 2 » pour vols, hors vue et en vue, d’aéronefs télépilotés sans équipage à bord dans le secteur d’Aigueperse (63)",
       "spatial": true,
@@ -1736,25 +1801,25 @@
       "parserVersion": "capclair-supaip-parser-3.0.3"
     }
   ],
-  "featureCount": 486,
-  "publicationCount": 103,
-  "publicationsWithGeometry": 75,
-  "featuresWithVerticalLimits": 484,
+  "featureCount": 504,
+  "publicationCount": 107,
+  "publicationsWithGeometry": 78,
+  "featuresWithVerticalLimits": 502,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "9e93f875b97887670aa18a587dbe59adf012fd6c308ae75516143dc3820473ef",
-  "geoJsonSize": 1761932,
+  "geoJsonSha256": "1ceb7d9290180365e685bd0a6f5e1c92a924cb7b4dd4d33ffb940ba90cd16553",
+  "geoJsonSize": 1815071,
   "files": {
     "data.geojson": {
-      "sha256": "9e93f875b97887670aa18a587dbe59adf012fd6c308ae75516143dc3820473ef",
-      "size": 1761932
+      "sha256": "1ceb7d9290180365e685bd0a6f5e1c92a924cb7b4dd4d33ffb940ba90cd16553",
+      "size": 1815071
     },
     "status.json": {
-      "sha256": "4307d41cf00cd34a246506e3ad0a68d1c56ffbacc1fec0c98f02fdd8a2379869",
+      "sha256": "a615595c41073b1cd1df1f204c86ca226d0ff5838aed27508980627b7173addd",
       "size": 3511
     },
     "unmapped.json": {
-      "sha256": "6a97774d2affbfeeff75ba8930d285690ea0259a235532a804737bdd415ebecf",
-      "size": 65505
+      "sha256": "9821a1b299932acfd1ef97617778e2df0165880b23e10b0daab60e4791d04dfc",
+      "size": 67861
     }
   },
   "legacyInvalidGeometryExceptions": [
