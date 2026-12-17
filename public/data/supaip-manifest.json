@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T06:04:59Z",
-  "datasetGeneratedAt": "2026-12-17T06:04:59Z",
-  "datasetRevision": "00498656fb1bda6e4c2dcf01947bfc744c42ab0e91776340d857631de4f6b6e7",
-  "businessContentSha256": "00498656fb1bda6e4c2dcf01947bfc744c42ab0e91776340d857631de4f6b6e7",
+  "generatedAt": "2026-12-17T13:24:56Z",
+  "datasetGeneratedAt": "2026-12-17T13:24:56Z",
+  "datasetRevision": "d6e4ec279b65bbcd17abb93ec6a482fb25d5858ce22fc60caff52c6466a689ef",
+  "businessContentSha256": "d6e4ec279b65bbcd17abb93ec6a482fb25d5858ce22fc60caff52c6466a689ef",
   "sourceUrl": "https://www.sia.aviation-civile.gouv.fr/documents/supaip/aip/id/6",
   "parserVersion": "capclair-supaip-parser-3.0.3",
   "publications": [
@@ -15,9 +15,9 @@
       "expectedNamedGeometryCount": 1,
       "declaredZoneCount": 1,
       "missingVerticalCount": 0,
-      "status": "conservative",
+      "status": "complete",
       "partial": false,
-      "conservative": true,
+      "conservative": false,
       "fallback": false,
       "safetyFallbackFeatureCount": 0,
       "safetyFallbackFeatureNames": [],
@@ -42,8 +42,8 @@
       "expectedNamedGeometryCount": 3,
       "declaredZoneCount": 3,
       "missingVerticalCount": 0,
-      "status": "partial",
-      "partial": true,
+      "status": "complete",
+      "partial": false,
       "conservative": false,
       "fallback": false,
       "safetyFallbackFeatureCount": 0,
@@ -88,8 +88,8 @@
       "expectedNamedGeometryCount": 5,
       "declaredZoneCount": 5,
       "missingVerticalCount": 0,
-      "status": "partial",
-      "partial": true,
+      "status": "complete",
+      "partial": false,
       "conservative": false,
       "fallback": false,
       "safetyFallbackFeatureCount": 0,
@@ -1879,20 +1879,20 @@
   "publicationsWithGeometry": 81,
   "featuresWithVerticalLimits": 493,
   "featuresWithoutVerticalLimits": 2,
-  "geoJsonSha256": "ecdb2bb71e46d0060e75385f01b56d5c97f179d07e14483cb42c19c58d04352b",
+  "geoJsonSha256": "4c9608d5d161d6075966f9e1832f571258baf4b2218eaba979a2b3b628961204",
   "geoJsonSize": 1706071,
   "files": {
     "data.geojson": {
-      "sha256": "ecdb2bb71e46d0060e75385f01b56d5c97f179d07e14483cb42c19c58d04352b",
+      "sha256": "4c9608d5d161d6075966f9e1832f571258baf4b2218eaba979a2b3b628961204",
       "size": 1706071
     },
     "status.json": {
-      "sha256": "3ebbfd260a08ccb401f04972d55382f4bc1660fa9870848715753a3c9250472b",
+      "sha256": "49a9ca3c4a879d1932bec9ea45f63e302a3199322e89215f20ca5852a9b88b54",
       "size": 3511
     },
     "unmapped.json": {
-      "sha256": "85c0d2782785443d070521f2730e513eec1de21010a10a86a3e392557b19446d",
-      "size": 69427
+      "sha256": "dcca1f3096550e9095933cfc2e4c0d83afcc5696352c87781f363ce95dd56404",
+      "size": 66197
     }
   },
   "legacyInvalidGeometryExceptions": [
