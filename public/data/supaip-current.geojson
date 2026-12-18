@@ -1187,7 +1187,7 @@
         "supAip": "260/26",
         "title": "Création de 4 Zones Réglementées Temporaires (ZRT) entre les centres hospitaliers de Beaujeu, Villefranche-sur-Saône, Trévoux et Tarare (69)",
         "validFrom": "2027-01-01T00:00:00Z",
-        "validTo": "2027-12-31T23:59:59Z",
+        "validTo": "2027-01-01T23:59:59Z",
         "activationMode": "notam",
         "activationText": "TOUTES LES ZONES - Du 01 janvier 2027 au 31 décembre 2027 Activable H24",
         "lowerLimit": "SFC",
@@ -1201,7 +1201,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "f5539bca9c27cc005a6e",
+        "sourceFingerprint": "15217083c79c3fb7e047",
         "parserVersion": "capclair-supaip-parser-3.0.3"
       },
       "geometry": {
@@ -1295,7 +1295,7 @@
         "supAip": "260/26",
         "title": "Création de 4 Zones Réglementées Temporaires (ZRT) entre les centres hospitaliers de Beaujeu, Villefranche-sur-Saône, Trévoux et Tarare (69)",
         "validFrom": "2027-01-01T00:00:00Z",
-        "validTo": "2027-12-31T23:59:59Z",
+        "validTo": "2027-01-01T23:59:59Z",
         "activationMode": "notam",
         "activationText": "TOUTES LES ZONES - Du 01 janvier 2027 au 31 décembre 2027 Activable H24",
         "lowerLimit": "SFC",
@@ -1309,7 +1309,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "f5539bca9c27cc005a6e",
+        "sourceFingerprint": "15217083c79c3fb7e047",
         "parserVersion": "capclair-supaip-parser-3.0.3"
       },
       "geometry": {
@@ -1459,7 +1459,7 @@
         "supAip": "260/26",
         "title": "Création de 4 Zones Réglementées Temporaires (ZRT) entre les centres hospitaliers de Beaujeu, Villefranche-sur-Saône, Trévoux et Tarare (69)",
         "validFrom": "2027-01-01T00:00:00Z",
-        "validTo": "2027-12-31T23:59:59Z",
+        "validTo": "2027-01-01T23:59:59Z",
         "activationMode": "notam",
         "activationText": "TOUTES LES ZONES - Du 01 janvier 2027 au 31 décembre 2027 Activable H24",
         "lowerLimit": "SFC",
@@ -1473,7 +1473,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "f5539bca9c27cc005a6e",
+        "sourceFingerprint": "15217083c79c3fb7e047",
         "parserVersion": "capclair-supaip-parser-3.0.3"
       },
       "geometry": {
@@ -1639,7 +1639,7 @@
         "supAip": "260/26",
         "title": "Création de 4 Zones Réglementées Temporaires (ZRT) entre les centres hospitaliers de Beaujeu, Villefranche-sur-Saône, Trévoux et Tarare (69)",
         "validFrom": "2027-01-01T00:00:00Z",
-        "validTo": "2027-12-31T23:59:59Z",
+        "validTo": "2027-01-01T23:59:59Z",
         "activationMode": "notam",
         "activationText": "TOUTES LES ZONES - Du 01 janvier 2027 au 31 décembre 2027 Activable H24",
         "lowerLimit": "SFC",
@@ -1653,7 +1653,7 @@
         "geometrySource": "automatic-layout-v3",
         "geometryConfidence": "high",
         "geometryWarnings": [],
-        "sourceFingerprint": "f5539bca9c27cc005a6e",
+        "sourceFingerprint": "15217083c79c3fb7e047",
         "parserVersion": "capclair-supaip-parser-3.0.3"
       },
       "geometry": {
@@ -56560,8 +56560,8 @@
       }
     }
   ],
-  "generatedAt": "2026-12-18T05:35:24Z",
-  "datasetGeneratedAt": "2026-12-18T05:35:24Z",
-  "datasetRevision": "6de71d199ce5f83a45a043dbd8462bcbbf614251b744badbe09006e05efc0cad",
-  "businessContentSha256": "6de71d199ce5f83a45a043dbd8462bcbbf614251b744badbe09006e05efc0cad"
+  "generatedAt": "2026-12-18T12:58:48Z",
+  "datasetGeneratedAt": "2026-12-18T12:58:48Z",
+  "datasetRevision": "8ecbefbcbb27d68369a52ae416afc03d9d4abef4498a60eadf8ad490eca232ff",
+  "businessContentSha256": "8ecbefbcbb27d68369a52ae416afc03d9d4abef4498a60eadf8ad490eca232ff"
 }
